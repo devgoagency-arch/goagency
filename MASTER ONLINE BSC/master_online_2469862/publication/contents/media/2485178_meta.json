@@ -1,0 +1,48 @@
+{
+  "id" : 2485178,
+  "type" : 4,
+  "src" : "$media$2485178.webp",
+  "icon" : "$media$2485178.webp",
+  "label" : "Inspiration%20day%202.JPG",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-28 22:49:24",
+  "lastUpdateDate" : "2025-07-28 22:49:26",
+  "beginDate" : "2025-07-28 22:49:24",
+  "version" : 1,
+  "name" : "inspiration20day202.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2485178.webp",
+  "originalFileSize" : 178818,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2485178" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "2000x1500"
+}

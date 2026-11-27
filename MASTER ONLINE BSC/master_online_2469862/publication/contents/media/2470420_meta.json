@@ -1,0 +1,48 @@
+{
+  "id" : 2470420,
+  "type" : 4,
+  "src" : "$media$2470420.webp",
+  "icon" : "$media$2470420.webp",
+  "label" : "portada-2024.jpg-copy_1.webp",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-02 19:48:46",
+  "lastUpdateDate" : "2025-07-02 19:48:47",
+  "beginDate" : "2025-07-02 19:48:46",
+  "version" : 1,
+  "name" : "portada-2024.jpg-copy_1.webp",
+  "parent" : 2469861,
+  "originalFile" : "2470420.webp",
+  "originalFileSize" : 47002,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2470420" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1920x1080"
+}

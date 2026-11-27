@@ -1,0 +1,39 @@
+{
+  "id" : 2470275,
+  "type" : 5,
+  "src" : "$media$2470275.mp4",
+  "icon" : "$media$2470275/cover.jpg",
+  "label" : "Mensaje%20Oscar%20(1).mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-02 02:02:16",
+  "lastUpdateDate" : "2025-07-02 02:02:17",
+  "beginDate" : "2025-07-02 02:02:16",
+  "version" : 1,
+  "name" : "mensaje20oscar20(1).mp4",
+  "parent" : 2469861,
+  "originalFile" : "2470275.mp4",
+  "originalFileSize" : 21581793,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2470275" : "p_2470275"
+  },
+  "resolutions" : {
+    "p_2470275" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1080,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 2005154,
+  "duration" : 85.76,
+  "resolution" : "1080x607",
+  "status" : "LIVE"
+}

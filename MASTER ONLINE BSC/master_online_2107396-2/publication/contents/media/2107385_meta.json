@@ -1,0 +1,39 @@
+{
+  "id" : 2107385,
+  "type" : 5,
+  "src" : "$media$2107385.mp4",
+  "icon" : "$media$2107385/cover.jpg",
+  "label" : "AnaMoreno.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-09 17:28:19",
+  "lastUpdateDate" : "2024-06-09 17:28:20",
+  "beginDate" : "2024-06-09 17:28:19",
+  "version" : 1,
+  "name" : "anamoreno.mp4",
+  "parent" : 1766362,
+  "originalFile" : "2107385.mp4",
+  "originalFileSize" : 13808402,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2107385" : "p_2107385"
+  },
+  "resolutions" : {
+    "p_2107385" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 848,
+        "height" : 480,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 1498500,
+  "duration" : 73.421497,
+  "resolution" : "848x480",
+  "status" : "LIVE"
+}

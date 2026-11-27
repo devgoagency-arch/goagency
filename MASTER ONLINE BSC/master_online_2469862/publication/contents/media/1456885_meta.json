@@ -1,0 +1,54 @@
+{
+  "id" : 1456885,
+  "type" : 4,
+  "src" : "$media$1456885.png",
+  "icon" : "$media$1456885.png",
+  "label" : "INFORME-ANUAL.png",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2021-12-03 03:13:20",
+  "lastUpdateDate" : "2021-12-03 03:13:20",
+  "beginDate" : "2021-12-03 03:13:20",
+  "version" : 1,
+  "name" : "informe-anual.png",
+  "parent" : 1447188,
+  "originalFile" : "1456885.png",
+  "originalFileSize" : 14872,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "1456885" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "500x115"
+}

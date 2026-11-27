@@ -1,0 +1,22 @@
+<ul class="summary-content__list">
+
+  <li class="summary-content__list-item focusable depth-{{page.level}} summary-content__link" data-page="{{page.gotopage}}" data-id="{{page.id}}">
+    <div class="summary-content__list-item-text {{page.itemTextClass}}">{{page.textContent}}</div>
+    <span class="summary-content__list-item-pagenumber">{{page.pageNumber}}</span>
+    {{if showFavorites}}
+      <div class="summary-content__list-item-addToFavorites" style="color: {{favoritesColor}};" data-id="{{page.id}}">
+        {{if isPlusTheme}}
+            {{iconPlugin('plus-bold-v4', 'summary-content__list-item-addToFavorites-icon')}}
+        {{else}}
+            {{iconPlugin('favorite-bold-v4', 'summary-content__list-item-favorite-icon')}}
+        {{/if}}
+        <span>{{localePlugin('add')}}</span>
+      </div>
+    {{/if}}
+  </li>
+
+  {{each(i,subpage) page.items}}
+    {{templatePlugin( 'summaryItem', { "page": subpage, "showFavorites": showFavorites, "favoritesColor": favoritesColor, "isPlusTheme": isPlusTheme }) }}
+  {{/each}}
+
+</ul>

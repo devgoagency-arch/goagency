@@ -1,0 +1,39 @@
+{
+  "id" : 2108804,
+  "type" : 5,
+  "src" : "$media$2108804.mp4",
+  "icon" : "$media$2108804/cover.jpg",
+  "label" : "Camilo.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-11 15:37:28",
+  "lastUpdateDate" : "2024-06-11 15:37:30",
+  "beginDate" : "2024-06-11 15:37:28",
+  "version" : 1,
+  "name" : "camilo.mp4",
+  "parent" : 1766362,
+  "originalFile" : "2108804.mp4",
+  "originalFileSize" : 7256799,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2108804" : "p_2108804"
+  },
+  "resolutions" : {
+    "p_2108804" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1080,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 1022144,
+  "duration" : 56.193,
+  "resolution" : "1080x607",
+  "status" : "LIVE"
+}

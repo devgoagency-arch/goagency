@@ -1,0 +1,54 @@
+{
+  "id" : 2091414,
+  "type" : 4,
+  "src" : "$media$2091414.jpg",
+  "icon" : "$media$2091414.jpg",
+  "label" : "portada-bsc-2023-copy_7.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-05-16 18:47:24",
+  "lastUpdateDate" : "2024-05-16 18:47:24",
+  "beginDate" : "2024-05-16 18:47:24",
+  "version" : 1,
+  "name" : "portada-bsc-2023-copy_7.jpg",
+  "parent" : 1766362,
+  "originalFile" : "2091414.jpg",
+  "originalFileSize" : 173374,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2091414" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1920x1278"
+}

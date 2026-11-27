@@ -1,0 +1,54 @@
+{
+  "id" : 2097385,
+  "type" : 4,
+  "src" : "$media$2097385.jpg",
+  "icon" : "$media$2097385.jpg",
+  "label" : "BostonLos-Andes.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-05-27 02:37:30",
+  "lastUpdateDate" : "2024-05-27 02:37:30",
+  "beginDate" : "2024-05-27 02:37:30",
+  "version" : 1,
+  "name" : "bostonlos-andes.jpg",
+  "parent" : 1766362,
+  "originalFile" : "2097385.jpg",
+  "originalFileSize" : 207388,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2097385" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1600x902"
+}

@@ -1,0 +1,39 @@
+{
+  "id" : 2512298,
+  "type" : 5,
+  "src" : "$media$2512298.mp4",
+  "icon" : "$media$2512298/cover.jpg",
+  "label" : "Neuromodulacio%CC%81n-.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-09-24 22:12:57",
+  "lastUpdateDate" : "2025-09-24 22:12:58",
+  "beginDate" : "2025-09-24 22:12:57",
+  "version" : 1,
+  "name" : "neuromodulaciocc81n-.mp4",
+  "parent" : 2469861,
+  "originalFile" : "2512298.mp4",
+  "originalFileSize" : 25715133,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2512298" : "p_2512298"
+  },
+  "resolutions" : {
+    "p_2512298" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1080,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 1943561,
+  "duration" : 105.564,
+  "resolution" : "1080x607",
+  "status" : "LIVE"
+}

@@ -1,0 +1,48 @@
+{
+  "id" : 2495070,
+  "type" : 4,
+  "src" : "$media$2495070.webp",
+  "icon" : "$media$2495070.webp",
+  "label" : "Imagen%20de%20WhatsApp%202024-12-04%20a%20las%2012.11.07_d10ed60d.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-08-08 19:43:57",
+  "lastUpdateDate" : "2025-08-08 19:43:58",
+  "beginDate" : "2025-08-08 19:43:57",
+  "version" : 1,
+  "name" : "imagen20de20whatsapp202024-12-0420a20las2012.11.07_d10ed60d.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2495070.webp",
+  "originalFileSize" : 282276,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2495070" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1280x960"
+}

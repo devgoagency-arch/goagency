@@ -1,0 +1,39 @@
+{
+  "id" : 2108800,
+  "type" : 5,
+  "src" : "$media$2108800.mp4",
+  "icon" : "$media$2108800/cover.jpg",
+  "label" : "JohannaCarren%CC%83o%20(1).mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-11 02:54:36",
+  "lastUpdateDate" : "2024-06-11 02:54:38",
+  "beginDate" : "2024-06-11 02:54:36",
+  "version" : 1,
+  "name" : "johannacarrencc83o20(1).mp4",
+  "parent" : 1766362,
+  "originalFile" : "2108800.mp4",
+  "originalFileSize" : 46093357,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2108800" : "p_2108800"
+  },
+  "resolutions" : {
+    "p_2108800" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1080,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 5656119,
+  "duration" : 64.945,
+  "resolution" : "1080x607",
+  "status" : "LIVE"
+}

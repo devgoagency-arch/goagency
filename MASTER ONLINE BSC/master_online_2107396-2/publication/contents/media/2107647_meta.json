@@ -1,0 +1,39 @@
+{
+  "id" : 2107647,
+  "type" : 5,
+  "src" : "$media$2107647.mp4",
+  "icon" : "$media$2107647/cover.jpg",
+  "label" : "JuanitaNovoa%20(1).mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-11 02:49:57",
+  "lastUpdateDate" : "2024-06-11 02:49:59",
+  "beginDate" : "2024-06-11 02:49:57",
+  "version" : 1,
+  "name" : "juanitanovoa20(1).mp4",
+  "parent" : 1766362,
+  "originalFile" : "2107647.mp4",
+  "originalFileSize" : 19463753,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2107647" : "p_2107647"
+  },
+  "resolutions" : {
+    "p_2107647" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1080,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 2660743,
+  "duration" : 58.119,
+  "resolution" : "1080x607",
+  "status" : "LIVE"
+}

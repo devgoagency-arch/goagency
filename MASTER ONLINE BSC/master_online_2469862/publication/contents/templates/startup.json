@@ -1,0 +1,47 @@
+{
+  "reader" : {
+    "type" : "html",
+    "mode" : "3d",
+    "configurationVersion" : 2
+  },
+  "ui" : {
+    "paging" : {
+      "mode" : [ "counter", "vertical" ]
+    },
+    "menu" : {
+      "mode" : [ "aside", "topnav" ],
+      "topnav" : {
+        "display" : "sticky"
+      }
+    },
+    "theme" : {
+      "mode" : [ "v4" ]
+    }
+  },
+  "uiDesktop" : {
+    "menu" : {
+      "mode" : [ "aside", "topnav" ]
+    },
+    "paging" : {
+      "mode" : [ "lateral", "counter", "vertical" ],
+      "lateral" : {
+        "display" : "sticky"
+      }
+    }
+  },
+  "uiTab" : {
+    "menu" : {
+      "mode" : [ "aside", "topnav" ]
+    }
+  },
+  "core" : {
+    "viewer" : "v4",
+    "viewerDirection" : "horizontalExceptPhone",
+    "verticalArrowPosition" : "left",
+    "mode" : [ "html" ],
+    "format" : [ "epub-HTML" ]
+  },
+  "vendor" : {
+    "swiffy" : "7.3"
+  }
+}

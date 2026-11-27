@@ -1,0 +1,54 @@
+{
+  "id" : 2096491,
+  "type" : 4,
+  "src" : "$media$2096491.jpg",
+  "icon" : "$media$2096491.jpg",
+  "label" : "He%CC%81roes2.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-05-25 17:54:14",
+  "lastUpdateDate" : "2024-05-25 17:54:15",
+  "beginDate" : "2024-05-25 17:54:14",
+  "version" : 1,
+  "name" : "hecc81roes2.jpg",
+  "parent" : 1766362,
+  "originalFile" : "2096491.jpg",
+  "originalFileSize" : 259366,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2096491" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1200x1600"
+}

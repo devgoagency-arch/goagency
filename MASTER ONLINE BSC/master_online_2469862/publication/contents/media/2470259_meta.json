@@ -1,0 +1,48 @@
+{
+  "id" : 2470259,
+  "type" : 4,
+  "src" : "$media$2470259.webp",
+  "icon" : "$media$2470259.webp",
+  "label" : "beyondcare-7.jpg-copy_1.webp",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-01 19:57:09",
+  "lastUpdateDate" : "2025-07-01 19:57:10",
+  "beginDate" : "2025-07-01 19:57:09",
+  "version" : 1,
+  "name" : "beyondcare-7.jpg-copy_1.webp",
+  "parent" : 2469861,
+  "originalFile" : "2470259.webp",
+  "originalFileSize" : 165800,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2470259" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1200x800"
+}

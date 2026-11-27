@@ -1,0 +1,54 @@
+{
+  "id" : 2097598,
+  "type" : 4,
+  "src" : "$media$2097598.jpg",
+  "icon" : "$media$2097598.jpg",
+  "label" : "PremioAndi2.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-05-27 22:58:08",
+  "lastUpdateDate" : "2024-05-27 22:58:08",
+  "beginDate" : "2024-05-27 22:58:08",
+  "version" : 1,
+  "name" : "premioandi2.jpg",
+  "parent" : 1766362,
+  "originalFile" : "2097598.jpg",
+  "originalFileSize" : 269569,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2097598" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1600x900"
+}

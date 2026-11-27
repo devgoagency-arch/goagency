@@ -1,0 +1,39 @@
+{
+  "id" : 2107383,
+  "type" : 5,
+  "src" : "$media$2107383.mp4",
+  "icon" : "$media$2107383/cover.jpg",
+  "label" : "ferdussan-baja-copy_1.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-09 16:19:17",
+  "lastUpdateDate" : "2024-06-09 16:19:19",
+  "beginDate" : "2024-06-09 16:19:17",
+  "version" : 1,
+  "name" : "ferdussan-baja-copy_1.mp4",
+  "parent" : 1766362,
+  "originalFile" : "2107383.mp4",
+  "originalFileSize" : 17499161,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2107383" : "p_2107383"
+  },
+  "resolutions" : {
+    "p_2107383" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 960,
+        "height" : 540,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 670658,
+  "duration" : 208.24,
+  "resolution" : "960x540",
+  "status" : "LIVE"
+}

@@ -1,0 +1,48 @@
+{
+  "id" : 2470278,
+  "type" : 4,
+  "src" : "$media$2470278.webp",
+  "icon" : "$media$2470278.webp",
+  "label" : "Proyecto-uniandes-5.JPG",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-02 03:41:49",
+  "lastUpdateDate" : "2025-07-02 03:41:51",
+  "beginDate" : "2025-07-02 03:41:49",
+  "version" : 1,
+  "name" : "proyecto-uniandes-5.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2470278.webp",
+  "originalFileSize" : 138902,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2470278" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1600x1200"
+}

@@ -1,0 +1,54 @@
+{
+  "id" : 1456882,
+  "type" : 4,
+  "src" : "$media$1456882.jpg",
+  "icon" : "$media$1456882.jpg",
+  "label" : "sumario-copy(2).jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2021-12-02 22:50:55",
+  "lastUpdateDate" : "2021-12-02 22:50:55",
+  "beginDate" : "2021-12-02 22:50:55",
+  "version" : 1,
+  "name" : "sumario-copy(2).jpg",
+  "parent" : 1447188,
+  "originalFile" : "1456882.jpg",
+  "originalFileSize" : 29751,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "1456882" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "250x75"
+}

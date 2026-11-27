@@ -1,0 +1,39 @@
+{
+  "id" : 2512299,
+  "type" : 5,
+  "src" : "$media$2512299.mp4",
+  "icon" : "$media$2512299/cover.jpg",
+  "label" : "Proyecto%20Uniandes%20(1).mov",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-09-24 23:04:14",
+  "lastUpdateDate" : "2025-09-24 23:05:48",
+  "beginDate" : "2025-09-24 23:04:14",
+  "version" : 1,
+  "name" : "proyecto20uniandes20(1).mov.mp4",
+  "parent" : 2469861,
+  "originalFile" : "2512299.mp4",
+  "originalFileSize" : 17098561,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2512299" : "p_2512299"
+  },
+  "resolutions" : {
+    "p_2512299" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1280,
+        "height" : 720,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 1265746,
+  "duration" : 107.833,
+  "resolution" : "1080x608",
+  "status" : "LIVE"
+}

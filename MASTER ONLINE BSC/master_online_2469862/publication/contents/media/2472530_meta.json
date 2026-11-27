@@ -1,0 +1,48 @@
+{
+  "id" : 2472530,
+  "type" : 4,
+  "src" : "$media$2472530.webp",
+  "icon" : "$media$2472530.webp",
+  "label" : "IMG-20250409-WA0013.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-04 23:14:53",
+  "lastUpdateDate" : "2025-07-04 23:14:54",
+  "beginDate" : "2025-07-04 23:14:53",
+  "version" : 1,
+  "name" : "img-20250409-wa0013.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2472530.webp",
+  "originalFileSize" : 127190,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2472530" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "960x1280"
+}

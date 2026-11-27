@@ -1,0 +1,39 @@
+{
+  "id" : 2472400,
+  "type" : 5,
+  "src" : "$media$2472400.mp4",
+  "icon" : "$media$2472400/cover.jpg",
+  "label" : "profesionales20salud-copy_1.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-04 14:07:01",
+  "lastUpdateDate" : "2025-07-04 14:07:03",
+  "beginDate" : "2025-07-04 14:07:01",
+  "version" : 1,
+  "name" : "profesionales20salud-copy_1.mp4",
+  "parent" : 2469861,
+  "originalFile" : "2472400.mp4",
+  "originalFileSize" : 20211129,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2472400" : "p_2472400"
+  },
+  "resolutions" : {
+    "p_2472400" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1080,
+        "height" : 1920,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 9276800,
+  "duration" : 17.35,
+  "resolution" : "607x1080",
+  "status" : "LIVE"
+}

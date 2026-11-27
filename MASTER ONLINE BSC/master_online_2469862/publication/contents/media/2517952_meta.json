@@ -1,0 +1,48 @@
+{
+  "id" : 2517952,
+  "type" : 4,
+  "src" : "$media$2517952.webp",
+  "icon" : "$media$2517952.webp",
+  "label" : "graficos-bsc-2024-informe-anual-2024.jpg-copy_1.webp",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-10-02 13:54:17",
+  "lastUpdateDate" : "2025-10-02 13:54:17",
+  "beginDate" : "2025-10-02 13:54:17",
+  "version" : 1,
+  "name" : "graficos-bsc-2024-informe-anual-2024.jpg-copy_1.webp",
+  "parent" : 2517148,
+  "originalFile" : "2517952.webp",
+  "originalFileSize" : 4272,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2517952" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "356x94"
+}

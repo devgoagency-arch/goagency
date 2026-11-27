@@ -1,0 +1,48 @@
+{
+  "id" : 2494599,
+  "type" : 4,
+  "src" : "$media$2494599.webp",
+  "icon" : "$media$2494599.webp",
+  "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.26%20AM%20(1).jpeg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-08-08 19:35:38",
+  "lastUpdateDate" : "2025-08-08 19:35:39",
+  "beginDate" : "2025-08-08 19:35:38",
+  "version" : 1,
+  "name" : "whatsapp20image202024-12-0220at2011.01.2620am20(1).jpeg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2494599.webp",
+  "originalFileSize" : 150926,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2494599" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "960x1280"
+}

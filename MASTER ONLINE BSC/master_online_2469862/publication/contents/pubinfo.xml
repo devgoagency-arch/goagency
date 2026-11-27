@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root version="1.0.0">
+  <template url="$template$template.xml"/>
+  <contents url="$contents$contents.xml"/>
+  <statistics url="$contents$statistics.xml"/>
+  <variables>
+    <contents value="~/contents/"/>
+    <root value=".."/>
+    <system value="/publications/system"/>
+    <templates value="/publications/templates/default/"/>
+    <template value="$contents$templates/"/>
+    <aspgenerationId value="Z" />
+    <managerHost value="#" />
+  </variables>
+</root>

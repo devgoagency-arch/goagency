@@ -1,0 +1,54 @@
+{
+  "id" : 2097360,
+  "type" : 4,
+  "src" : "$media$2097360.jpg",
+  "icon" : "$media$2097360.jpg",
+  "label" : "libro25ancc83os-copy_6.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-05-25 19:37:40",
+  "lastUpdateDate" : "2024-05-25 19:37:40",
+  "beginDate" : "2024-05-25 19:37:40",
+  "version" : 1,
+  "name" : "libro25ancc83os-copy_6.jpg",
+  "parent" : 1766362,
+  "originalFile" : "2097360.jpg",
+  "originalFileSize" : 225439,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2097360" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1600x1067"
+}

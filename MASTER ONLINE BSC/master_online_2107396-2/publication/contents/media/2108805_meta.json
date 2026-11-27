@@ -1,0 +1,39 @@
+{
+  "id" : 2108805,
+  "type" : 5,
+  "src" : "$media$2108805.mp4",
+  "icon" : "$media$2108805/cover.jpg",
+  "label" : "GiselaMendoza-Vascular%20perife%CC%81rico.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-11 15:54:20",
+  "lastUpdateDate" : "2024-06-11 15:54:21",
+  "beginDate" : "2024-06-11 15:54:20",
+  "version" : 1,
+  "name" : "giselamendoza-vascular20perifecc81rico.mp4",
+  "parent" : 1766362,
+  "originalFile" : "2108805.mp4",
+  "originalFileSize" : 12662702,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2108805" : "p_2108805"
+  },
+  "resolutions" : {
+    "p_2108805" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 848,
+        "height" : 480,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 1501844,
+  "duration" : 67.361088,
+  "resolution" : "848x480",
+  "status" : "LIVE"
+}

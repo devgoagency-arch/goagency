@@ -1,0 +1,39 @@
+{
+  "id" : 2107394,
+  "type" : 5,
+  "src" : "$media$2107394.mp4",
+  "icon" : "$media$2107394/cover.jpg",
+  "label" : "Juliana%20Jaramillo%20(1).mov",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-09 19:28:37",
+  "lastUpdateDate" : "2024-06-09 19:29:36",
+  "beginDate" : "2024-06-09 19:28:37",
+  "version" : 1,
+  "name" : "juliana20jaramillo20(1).mov.mp4",
+  "parent" : 1766362,
+  "originalFile" : "2107394.mp4",
+  "originalFileSize" : 10769236,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2107394" : "p_2107394"
+  },
+  "resolutions" : {
+    "p_2107394" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1080,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 1639932,
+  "duration" : 51.919,
+  "resolution" : "1080x608",
+  "status" : "PROCESSING"
+}

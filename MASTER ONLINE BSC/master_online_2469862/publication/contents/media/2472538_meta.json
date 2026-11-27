@@ -1,0 +1,48 @@
+{
+  "id" : 2472538,
+  "type" : 4,
+  "src" : "$media$2472538.webp",
+  "icon" : "$media$2472538.webp",
+  "label" : "Foto%202.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-04 23:26:14",
+  "lastUpdateDate" : "2025-07-04 23:26:15",
+  "beginDate" : "2025-07-04 23:26:14",
+  "version" : 1,
+  "name" : "foto202.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2472538.webp",
+  "originalFileSize" : 141236,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2472538" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1600x1200"
+}

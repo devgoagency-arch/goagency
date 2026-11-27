@@ -1,0 +1,48 @@
+{
+  "id" : 2511753,
+  "type" : 4,
+  "src" : "$media$2511753.webp",
+  "icon" : "$media$2511753.webp",
+  "label" : "imagen20de20whatsapp202025-04-1120a20las2016.55.29_934913f2.jpg-copy_2.webp",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-09-19 19:58:07",
+  "lastUpdateDate" : "2025-09-19 19:58:08",
+  "beginDate" : "2025-09-19 19:58:07",
+  "version" : 1,
+  "name" : "imagen20de20whatsapp202025-04-1120a20las2016.55.29_934913f2.jpg-copy_2.webp",
+  "parent" : 2469861,
+  "originalFile" : "2511753.webp",
+  "originalFileSize" : 123364,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2511753" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1280x960"
+}

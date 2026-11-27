@@ -1,0 +1,54 @@
+{
+  "id" : 1449587,
+  "type" : 4,
+  "src" : "$media$1449587.png",
+  "icon" : "$media$1449587.png",
+  "label" : "logoBSC.png",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2021-11-23 20:06:09",
+  "lastUpdateDate" : "2021-11-23 20:06:09",
+  "beginDate" : "2021-11-23 20:06:09",
+  "version" : 0,
+  "name" : "logobsc.png",
+  "parent" : 1447188,
+  "originalFile" : "1449587.png",
+  "originalFileSize" : 31663,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "1449587" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "400x189"
+}

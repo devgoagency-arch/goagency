@@ -1,0 +1,48 @@
+{
+  "id" : 2471861,
+  "type" : 4,
+  "src" : "$media$2471861.webp",
+  "icon" : "$media$2471861.webp",
+  "label" : "DRC_8505.JPG",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-03 19:36:44",
+  "lastUpdateDate" : "2025-07-03 19:36:45",
+  "beginDate" : "2025-07-03 19:36:44",
+  "version" : 1,
+  "name" : "drc_8505.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2471861.webp",
+  "originalFileSize" : 66710,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2471861" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "2000x1325"
+}

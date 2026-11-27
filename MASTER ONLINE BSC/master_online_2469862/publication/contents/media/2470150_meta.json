@@ -1,0 +1,48 @@
+{
+  "id" : 2470150,
+  "type" : 4,
+  "src" : "$media$2470150.webp",
+  "icon" : "$media$2470150.webp",
+  "label" : "certificacic3b3n-cn-3.jpg-copy_1.webp",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-01 16:01:40",
+  "lastUpdateDate" : "2025-07-01 16:01:42",
+  "beginDate" : "2025-07-01 16:01:40",
+  "version" : 1,
+  "name" : "certificacic3b3n-cn-3.jpg-copy_1.webp",
+  "parent" : 2469861,
+  "originalFile" : "2470150.webp",
+  "originalFileSize" : 94144,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2470150" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1280x853"
+}

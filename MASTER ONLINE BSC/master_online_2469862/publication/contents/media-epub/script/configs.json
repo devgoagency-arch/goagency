@@ -1,0 +1,4078 @@
+{
+  "generalData" : {
+    "bgStyle" : { },
+    "containsDynamicText" : false,
+    "editablePublication" : { },
+    "activePageOffset" : 21
+  },
+  "pagesData" : [ {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundMedia" : {
+          "relUrl" : "${media}2470420.webp",
+          "label" : "portada-2024.jpg-copy_1.webp",
+          "genericItemId" : 572044,
+          "globalId" : 2470420,
+          "type" : "IMAGE"
+        }
+      }
+    },
+    "id" : "daf8e9cf-4c17-4307-80b4-144c091e2ae7",
+    "isTransparent" : true,
+    "showAlone" : false,
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "01a34170-9879-43b4-acc1-b28bec5a1331",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "5e583514-a280-41a2-bad0-15addd8e2190",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "8db174d6-e9ee-4552-9b57-50f3d8be8068",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737331988_40" : {
+        "slides" : [ {
+          "globalId" : 2469896,
+          "label" : "certificacic3b3n-cn-1.jpg-copy_1.webp",
+          "genericItemId" : 571669,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469896.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "61212-1751385691202-0",
+          "resolution" : "1280x853",
+          "iconName" : "2469896_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469898,
+          "label" : "certificacic3b3n-cn-2.jpg-copy_1.webp",
+          "genericItemId" : 571675,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469898.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "61212-1751385691202-1",
+          "resolution" : "1280x853",
+          "iconName" : "2469898_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470150,
+          "label" : "certificacic3b3n-cn-3.jpg-copy_1.webp",
+          "genericItemId" : 571681,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470150.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "61212-1751385691202-2",
+          "resolution" : "1280x853",
+          "iconName" : "2470150_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470152,
+          "label" : "certificacic3b3n-cn-4.jpg-copy_1.webp",
+          "genericItemId" : 571687,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470152.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "61212-1751385691202-3",
+          "resolution" : "1280x853",
+          "iconName" : "2470152_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470154,
+          "label" : "certificacic3b3n-cn-5.jpg-copy_1.webp",
+          "genericItemId" : 571693,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470154.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "61212-1751385691202-4",
+          "resolution" : "1280x853",
+          "iconName" : "2470154_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470156,
+          "label" : "tierra-verde-1.jpg-copy_1.webp",
+          "genericItemId" : 571699,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470156.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "61212-1751385691202-5",
+          "resolution" : "1280x853",
+          "iconName" : "2470156_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470158,
+          "label" : "tierra-verde-2.jpg-copy_1.webp",
+          "genericItemId" : 571705,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470158.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "61212-1751385691202-6",
+          "resolution" : "1280x853",
+          "iconName" : "2470158_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470160,
+          "label" : "tierra-verde-3.jpg-copy_1.webp",
+          "genericItemId" : 571711,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470160.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "61212-1751385691202-7",
+          "resolution" : "1280x853",
+          "iconName" : "2470160_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470161,
+          "label" : "tierra-verde-4.jpg-copy_1.webp",
+          "genericItemId" : 571714,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470161.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "61212-1751385691202-8",
+          "resolution" : "1280x853",
+          "iconName" : "2470161_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 3,
+          "autoZoom" : false,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true,
+          "autoZoomLevel" : 1.5
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "18524d1a-c498-4b4b-a8bd-5e334372d1ee",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737332044_41" : {
+        "slides" : [ {
+          "globalId" : 2469873,
+          "label" : "Foto%20voluntariado%20%2014.jpg",
+          "genericItemId" : 571598,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469873.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-0",
+          "resolution" : "1280x960",
+          "iconName" : "2469873_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469874,
+          "label" : "Foto%20voluntariado%20%2015.jpg",
+          "genericItemId" : 571601,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469874.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-1",
+          "resolution" : "1280x960",
+          "iconName" : "2469874_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469875,
+          "label" : "Foto%20voluntariado%20%2016.jpg",
+          "genericItemId" : 571604,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469875.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-2",
+          "resolution" : "1280x960",
+          "iconName" : "2469875_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469876,
+          "label" : "Foto%20voluntariado%20%2017.jpg",
+          "genericItemId" : 571607,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469876.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-3",
+          "resolution" : "1280x960",
+          "iconName" : "2469876_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469877,
+          "label" : "Foto%20voluntariado%20%2019.jpg",
+          "genericItemId" : 571610,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469877.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-4",
+          "resolution" : "960x1280",
+          "iconName" : "2469877_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469878,
+          "label" : "Foto%20voluntariado%201.jpg",
+          "genericItemId" : 571613,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469878.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-5",
+          "resolution" : "1600x1200",
+          "iconName" : "2469878_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469879,
+          "label" : "Foto%20voluntariado%2013.jpg",
+          "genericItemId" : 571616,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469879.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-6",
+          "resolution" : "1201x1280",
+          "iconName" : "2469879_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469880,
+          "label" : "Foto%20voluntariado%2018.jpg",
+          "genericItemId" : 571619,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469880.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-7",
+          "resolution" : "1280x960",
+          "iconName" : "2469880_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469881,
+          "label" : "voluntariado-1.jpg",
+          "genericItemId" : 571622,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469881.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-8",
+          "resolution" : "1280x960",
+          "iconName" : "2469881_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469882,
+          "label" : "voluntariado-2.jpg",
+          "genericItemId" : 571625,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469882.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-9",
+          "resolution" : "1280x960",
+          "iconName" : "2469882_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469883,
+          "label" : "voluntariado-3.jpg",
+          "genericItemId" : 571628,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469883.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-10",
+          "resolution" : "1280x960",
+          "iconName" : "2469883_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469884,
+          "label" : "voluntariado-4.jpg",
+          "genericItemId" : 571631,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469884.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-11",
+          "resolution" : "1280x960",
+          "iconName" : "2469884_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469885,
+          "label" : "voluntariado-5.jpg",
+          "genericItemId" : 571634,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469885.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-12",
+          "resolution" : "1280x960",
+          "iconName" : "2469885_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469886,
+          "label" : "voluntariado-6.jpg",
+          "genericItemId" : 571637,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469886.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-13",
+          "resolution" : "1280x960",
+          "iconName" : "2469886_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469887,
+          "label" : "voluntariado-7.jpg",
+          "genericItemId" : 571640,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469887.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63890-1751383244524-14",
+          "resolution" : "1280x960",
+          "iconName" : "2469887_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 3,
+          "autoZoom" : false,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      },
+      "plugin-slider-1760737332097_42" : {
+        "slides" : [ {
+          "globalId" : 2469869,
+          "label" : "01-great.jpg",
+          "genericItemId" : 571571,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469869.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63891-1751383155528-0",
+          "resolution" : "1280x960",
+          "iconName" : "2469869_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469871,
+          "label" : "02-great.jpg",
+          "genericItemId" : 571592,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469871.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63891-1751383155528-1",
+          "resolution" : "1280x960",
+          "iconName" : "2469871_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2469872,
+          "label" : "03-great.jpg",
+          "genericItemId" : 571595,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2469872.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "63891-1751383155528-2",
+          "resolution" : "1280x960",
+          "iconName" : "2469872_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 3,
+          "autoZoom" : false,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5,
+          "appearsOnClick" : false
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : { },
+    "id" : "8db174d6-e9ee-4552-9b57-50f3d8be8068",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737330222_35" : {
+        "slides" : [ {
+          "globalId" : 2471854,
+          "label" : "DRC_8572.JPG",
+          "genericItemId" : 572367,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2471854.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "74109-1751568997591-0",
+          "resolution" : "2000x1325",
+          "iconName" : "2471854_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2471855,
+          "label" : "DRC_8593.JPG",
+          "genericItemId" : 572370,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2471855.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "74109-1751568997591-1",
+          "resolution" : "2000x1325",
+          "iconName" : "2471855_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 3,
+          "autoZoom" : false,
+          "autoZoomLevel" : 1.5,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : { },
+    "id" : "18524d1a-c498-4b4b-a8bd-5e334372d1ee",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737330175_34" : {
+        "slides" : [ {
+          "globalId" : 2471858,
+          "label" : "DRC_8397.JPG",
+          "genericItemId" : 572382,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2471858.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "74272-1751571371705-1",
+          "resolution" : "2000x1325",
+          "iconName" : "2471858_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2471861,
+          "label" : "DRC_8505.JPG",
+          "genericItemId" : 572391,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2471861.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "74272-1751571371705-4",
+          "resolution" : "2000x1325",
+          "iconName" : "2471861_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2471862,
+          "label" : "DSC_0122.JPG",
+          "genericItemId" : 572394,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2471862.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "74272-1751571371705-5",
+          "resolution" : "2000x1334",
+          "iconName" : "2471862_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2471864,
+          "label" : "DSC_0144.JPG",
+          "genericItemId" : 572400,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2471864.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "74272-1751571371705-7",
+          "resolution" : "2000x1334",
+          "iconName" : "2471864_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2471865,
+          "label" : "DSC_0160.JPG",
+          "genericItemId" : 572403,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2471865.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "74272-1751571371705-8",
+          "resolution" : "2000x1334",
+          "iconName" : "2471865_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2471866,
+          "label" : "DSC_0178.JPG",
+          "genericItemId" : 572406,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2471866.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "74272-1751571371705-9",
+          "resolution" : "2000x1334",
+          "iconName" : "2471866_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2511751,
+          "label" : "dsc_0144.jpg-copy_1.webp",
+          "genericItemId" : 588447,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2511751.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "74272-1758305944878-0",
+          "resolution" : "2000x1334",
+          "iconName" : "2511751_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 3,
+          "autoZoom" : false,
+          "autoZoomLevel" : 1.5,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : { },
+    "id" : "03724101-3485-47f3-a5b6-acc4408fd2dc",
+    "isTransparent" : true,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737331935_39" : {
+        "slides" : [ {
+          "globalId" : 2470256,
+          "label" : "beyondcare.jpeg-copy_1.webp",
+          "genericItemId" : 571857,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470256.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "65988-1751399815620-0",
+          "resolution" : "1600x1066",
+          "iconName" : "2470256_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470257,
+          "label" : "beyondcare_2.jpg-copy_1.webp",
+          "genericItemId" : 571860,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470257.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "65988-1751399815620-1",
+          "resolution" : "1200x900",
+          "iconName" : "2470257_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470258,
+          "label" : "beyondcare_6.jpeg-copy_1.webp",
+          "genericItemId" : 571863,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470258.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "65988-1751399815620-2",
+          "resolution" : "1200x900",
+          "iconName" : "2470258_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470259,
+          "label" : "beyondcare-7.jpg-copy_1.webp",
+          "genericItemId" : 571866,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470259.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "65988-1751399815620-3",
+          "resolution" : "1200x800",
+          "iconName" : "2470259_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 3,
+          "autoZoom" : false,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true,
+          "autoZoomLevel" : 1.5
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : { },
+    "id" : "735f73ec-867b-433b-86bd-d6e0ab41ceef",
+    "isTransparent" : true,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737331813_38" : {
+        "slides" : [ {
+          "globalId" : 2470262,
+          "label" : "desayunohealthtechforoandi_comida4.jpg-copy_1.webp",
+          "genericItemId" : 571875,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470262.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "66580-1751402957588-0",
+          "resolution" : "2000x1500",
+          "iconName" : "2470262_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470263,
+          "label" : "desayunohealthtechforoandi_final3.jpg-copy_1.webp",
+          "genericItemId" : 571878,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470263.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "66580-1751402957588-1",
+          "resolution" : "2000x1500",
+          "iconName" : "2470263_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 3,
+          "autoZoom" : false,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5,
+          "arrowsVisible" : true
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "03724101-3485-47f3-a5b6-acc4408fd2dc",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "735f73ec-867b-433b-86bd-d6e0ab41ceef",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737329646_27" : {
+        "slides" : [ {
+          "globalId" : 2485176,
+          "label" : "INSPIRATION.JPG",
+          "genericItemId" : 577833,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2485176.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "80244-1753742948524-0",
+          "resolution" : "2000x1500",
+          "iconName" : "2485176_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2485177,
+          "label" : "INSPIRATION%20DAY.JPG",
+          "genericItemId" : 577836,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2485177.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "80244-1753742948524-1",
+          "resolution" : "2000x1500",
+          "iconName" : "2485177_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2485178,
+          "label" : "Inspiration%20day%202.JPG",
+          "genericItemId" : 577839,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2485178.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "80244-1753742948524-2",
+          "resolution" : "2000x1500",
+          "iconName" : "2485178_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2485179,
+          "label" : "Inspiration%204.JPG",
+          "genericItemId" : 577842,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2485179.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "80244-1753742948524-3",
+          "resolution" : "2000x1500",
+          "iconName" : "2485179_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true,
+          "autoZoomLevel" : 1.5
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "6fe25ee0-6fa8-4568-ab6f-c835169aa12f",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "e804d71a-c919-483d-b56b-6332a048c068",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : { },
+    "id" : "b7ec087e-cb93-4cd2-91a4-e36a46dd32c4",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : { },
+    "id" : "f6b90eee-bac3-470f-a46b-8da1eded942a",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "03724101-3485-47f3-a5b6-acc4408fd2dc",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737330280_36" : {
+        "slides" : [ {
+          "globalId" : 2470276,
+          "label" : "Proyecto-uniandes-1.JPG",
+          "genericItemId" : 571924,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470276.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "68410-1751427700409-0",
+          "resolution" : "1600x1200",
+          "iconName" : "2470276_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470277,
+          "label" : "Proyecto-uniandes-4.JPG",
+          "genericItemId" : 571927,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470277.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "68410-1751427700409-1",
+          "resolution" : "1600x1200",
+          "iconName" : "2470277_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2470278,
+          "label" : "Proyecto-uniandes-5.JPG",
+          "genericItemId" : 571930,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2470278.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "68410-1751427700409-2",
+          "resolution" : "1600x1200",
+          "iconName" : "2470278_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 3,
+          "autoZoom" : false,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true,
+          "autoZoomLevel" : 1.5,
+          "scaleImage" : true
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "735f73ec-867b-433b-86bd-d6e0ab41ceef",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : { },
+    "id" : "2b3a90cd-2e58-4e5e-8a3d-f44b25dbe482",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : { },
+    "id" : "d27a383c-4b0a-41e5-8b25-bee7224a226a",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737329190_22" : {
+        "slides" : [ {
+          "globalId" : 2511753,
+          "label" : "imagen20de20whatsapp202025-04-1120a20las2016.55.29_934913f2.jpg-copy_2.webp",
+          "genericItemId" : 588455,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2511753.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "86461-1758311885204-0",
+          "resolution" : "1280x960",
+          "iconName" : "2511753_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2511754,
+          "label" : "photo-2025-04-11-16-55-27.jpg-copy_2.webp",
+          "genericItemId" : 588458,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2511754.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "86461-1758311885204-1",
+          "resolution" : "1280x960",
+          "iconName" : "2511754_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2511755,
+          "label" : "photo-2025-04-11-16-55-27206.jpg-copy_2.webp",
+          "genericItemId" : 588461,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2511755.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "86461-1758311885204-2",
+          "resolution" : "1280x960",
+          "iconName" : "2511755_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2511756,
+          "label" : "photo-2025-04-11-16-55-27205.jpg-copy_2.webp",
+          "genericItemId" : 588464,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2511756.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "86461-1758311885204-3",
+          "resolution" : "1280x960",
+          "iconName" : "2511756_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 3,
+          "autoZoom" : false,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true,
+          "autoZoomLevel" : 1.5
+        }
+      },
+      "plugin-slider-1760737329727_28" : {
+        "slides" : [ {
+          "globalId" : 2472534,
+          "label" : "Why%20We%20EKOS%201.jpg",
+          "genericItemId" : 572736,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472534.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "78265-1751671554987-0",
+          "resolution" : "900x1600",
+          "iconName" : "2472534_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472535,
+          "label" : "Foto%206.jpg",
+          "genericItemId" : 572739,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472535.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "78265-1751671554987-1",
+          "resolution" : "1600x1200",
+          "iconName" : "2472535_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472536,
+          "label" : "Foto%204.jpg",
+          "genericItemId" : 572742,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472536.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "78265-1751671554987-2",
+          "resolution" : "960x1280",
+          "iconName" : "2472536_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472537,
+          "label" : "Foto%203.jpg",
+          "genericItemId" : 572745,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472537.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "78265-1751671554987-3",
+          "resolution" : "1280x960",
+          "iconName" : "2472537_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472538,
+          "label" : "Foto%202.jpg",
+          "genericItemId" : 572748,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472538.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "78265-1751671554987-4",
+          "resolution" : "1600x1200",
+          "iconName" : "2472538_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472539,
+          "label" : "Cardiovid%202.jpg",
+          "genericItemId" : 572751,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472539.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "78265-1751671554987-5",
+          "resolution" : "1280x960",
+          "iconName" : "2472539_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 2,
+          "autoZoom" : false,
+          "scaleImage" : false,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      },
+      "plugin-slider-1760737329808_29" : {
+        "slides" : [ {
+          "globalId" : 2472528,
+          "label" : "Sao%20Pablo.jpg",
+          "genericItemId" : 572718,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472528.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "78138-1751670878781-0",
+          "resolution" : "2000x1500",
+          "iconName" : "2472528_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472529,
+          "label" : "PREV.jpg",
+          "genericItemId" : 572721,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472529.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "78138-1751670878781-1",
+          "resolution" : "1280x960",
+          "iconName" : "2472529_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472530,
+          "label" : "IMG-20250409-WA0013.jpg",
+          "genericItemId" : 572724,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472530.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "78138-1751670878782-2",
+          "resolution" : "960x1280",
+          "iconName" : "2472530_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472531,
+          "label" : "IMG-20250409-WA0011.jpg",
+          "genericItemId" : 572727,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472531.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "78138-1751670878782-3",
+          "resolution" : "2000x1500",
+          "iconName" : "2472531_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472532,
+          "label" : "Congreso%20Nacional%20de%20Dolor.jpg",
+          "genericItemId" : 572730,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472532.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "78138-1751670878782-4",
+          "resolution" : "960x1280",
+          "iconName" : "2472532_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 2,
+          "autoZoom" : false,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      },
+      "plugin-slider-1760737329849_30" : {
+        "slides" : [ {
+          "globalId" : 2472509,
+          "label" : "WhatsApp%20Image%202025-03-18%20at%209.07.11%20AM.jpeg",
+          "genericItemId" : 572656,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472509.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77845-1751649363547-0",
+          "resolution" : "1280x960",
+          "iconName" : "2472509_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472510,
+          "label" : "WhatsApp%20Image%202025-03-18%20at%209.07.11%20AM%20(1).jpeg",
+          "genericItemId" : 572659,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472510.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77845-1751649363547-1",
+          "resolution" : "960x1280",
+          "iconName" : "2472510_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472511,
+          "label" : "PHOTO-2025-03-13-16-27-31.jpg",
+          "genericItemId" : 572662,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472511.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77845-1751649363547-2",
+          "resolution" : "1280x960",
+          "iconName" : "2472511_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 2,
+          "autoZoom" : false,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      },
+      "plugin-slider-1760737329987_31" : {
+        "slides" : [ {
+          "globalId" : 2472440,
+          "label" : "WhatsApp%20Image%202025-04-28%20at%202.04.58%20PM.jpeg",
+          "genericItemId" : 572599,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472440.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77276-1751643774986-0",
+          "resolution" : "2000x1500",
+          "iconName" : "2472440_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472441,
+          "label" : "WhatsApp%20Image%202025-04-28%20at%201.53.07%20PM.jpeg",
+          "genericItemId" : 572602,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472441.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77276-1751643774986-1",
+          "resolution" : "2000x1500",
+          "iconName" : "2472441_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472442,
+          "label" : "WhatsApp%20Image%202025-04-28%20at%201.53.05%20PM.jpeg",
+          "genericItemId" : 572605,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472442.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77276-1751643774986-2",
+          "resolution" : "2000x1147",
+          "iconName" : "2472442_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472443,
+          "label" : "WhatsApp%20Image%202025-04-28%20at%201.53.03%20PM.jpeg",
+          "genericItemId" : 572608,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472443.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77276-1751643774986-3",
+          "resolution" : "2000x1500",
+          "iconName" : "2472443_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 2,
+          "autoZoom" : false,
+          "scaleImage" : true,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      },
+      "plugin-slider-1760737330035_32" : {
+        "slides" : [ {
+          "globalId" : 2472431,
+          "label" : "d2425bdf-db53-496f-82c1-c8fd6e98d165.JPG",
+          "genericItemId" : 572572,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472431.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77138-1751642824856-0",
+          "resolution" : "1200x1600",
+          "iconName" : "2472431_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472432,
+          "label" : "d06319d0-2e01-46a7-8ace-8596321ebdbe.JPG",
+          "genericItemId" : 572575,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472432.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77138-1751642824857-1",
+          "resolution" : "828x1178",
+          "iconName" : "2472432_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472433,
+          "label" : "cb15b3db-3574-4170-9a2b-e84b28fdb728.JPG",
+          "genericItemId" : 572578,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472433.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77138-1751642824857-2",
+          "resolution" : "1600x1200",
+          "iconName" : "2472433_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472434,
+          "label" : "c0aa341a-ad54-485d-bc27-913325fdc522.JPG",
+          "genericItemId" : 572581,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472434.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77138-1751642824857-3",
+          "resolution" : "1528x1528",
+          "iconName" : "2472434_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472435,
+          "label" : "7b9cc324-c734-4df3-b8a0-ce4a34fbb6e2.JPG",
+          "genericItemId" : 572584,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472435.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77138-1751642824857-4",
+          "resolution" : "1600x1200",
+          "iconName" : "2472435_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472436,
+          "label" : "549073c1-1bff-4a9e-be72-38f97b373f10.JPG",
+          "genericItemId" : 572587,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472436.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77138-1751642824857-5",
+          "resolution" : "1600x1200",
+          "iconName" : "2472436_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472437,
+          "label" : "34132167-01a4-4e52-a8ac-0e87751e3fe1.JPG",
+          "genericItemId" : 572590,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472437.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77138-1751642824857-6",
+          "resolution" : "1280x1280",
+          "iconName" : "2472437_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472438,
+          "label" : "1d77ad50-b2af-43c9-ad97-3c57a994e320.JPG",
+          "genericItemId" : 572593,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472438.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77138-1751642824857-7",
+          "resolution" : "600x800",
+          "iconName" : "2472438_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472439,
+          "label" : "0333586f-b9d6-4484-a1aa-059f2d510be7.JPG",
+          "genericItemId" : 572596,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472439.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "77138-1751642824857-8",
+          "resolution" : "1600x1200",
+          "iconName" : "2472439_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 2,
+          "autoZoom" : false,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "2b3a90cd-2e58-4e5e-8a3d-f44b25dbe482",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "d27a383c-4b0a-41e5-8b25-bee7224a226a",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737330120_33" : {
+        "slides" : [ {
+          "globalId" : 2472402,
+          "label" : "photo-2024-10-04-15-12-115b15d.jpg-copy_2.webp",
+          "genericItemId" : 572485,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472402.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "76068-1751640551788-0",
+          "resolution" : "1200x1600",
+          "iconName" : "2472402_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472404,
+          "label" : "photo-2024-10-04-15-12-11.jpg-copy_2.webp",
+          "genericItemId" : 572491,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472404.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "76068-1751640551788-1",
+          "resolution" : "1200x1600",
+          "iconName" : "2472404_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2472406,
+          "label" : "photo-2024-10-04-15-12-105b15d.jpg-copy_2.webp",
+          "genericItemId" : 572497,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2472406.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "76068-1751640551788-2",
+          "resolution" : "1600x1600",
+          "iconName" : "2472406_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 3,
+          "autoZoom" : false,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "2b3a90cd-2e58-4e5e-8a3d-f44b25dbe482",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737329482_26" : {
+        "slides" : [ {
+          "globalId" : 2494598,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.26%20AM%20(2).jpeg",
+          "genericItemId" : 579206,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2494598.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-0",
+          "resolution" : "1280x960",
+          "iconName" : "2494598_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2494599,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.26%20AM%20(1).jpeg",
+          "genericItemId" : 579209,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2494599.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-1",
+          "resolution" : "960x1280",
+          "iconName" : "2494599_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495050,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.25%20AM%20(2).jpeg",
+          "genericItemId" : 579212,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495050.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-2",
+          "resolution" : "960x1280",
+          "iconName" : "2495050_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495051,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.24%20AM%20(2).jpeg",
+          "genericItemId" : 579215,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495051.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-3",
+          "resolution" : "960x1280",
+          "iconName" : "2495051_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495052,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2010.44.23%20AM%20(2).jpeg",
+          "genericItemId" : 579218,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495052.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681760875-0",
+          "resolution" : "960x1280",
+          "iconName" : "2495052_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495053,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.23%20AM%20(2).jpeg",
+          "genericItemId" : 579221,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495053.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-4",
+          "resolution" : "960x1280",
+          "iconName" : "2495053_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495054,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.22%20AM.jpeg",
+          "genericItemId" : 579224,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495054.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-5",
+          "resolution" : "960x1280",
+          "iconName" : "2495054_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495055,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.22%20AM%20(1).jpeg",
+          "genericItemId" : 579227,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495055.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-6",
+          "resolution" : "960x1280",
+          "iconName" : "2495055_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495056,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.21%20AM%20(3).jpeg",
+          "genericItemId" : 579230,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495056.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-7",
+          "resolution" : "960x1280",
+          "iconName" : "2495056_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495057,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.21%20AM%20(2).jpeg",
+          "genericItemId" : 579233,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495057.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-8",
+          "resolution" : "960x1280",
+          "iconName" : "2495057_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495058,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.20%20AM%20(3).jpeg",
+          "genericItemId" : 579236,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495058.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-9",
+          "resolution" : "960x1280",
+          "iconName" : "2495058_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495059,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.20%20AM%20(1).jpeg",
+          "genericItemId" : 579239,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495059.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-10",
+          "resolution" : "960x1280",
+          "iconName" : "2495059_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495060,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.01.19%20AM.jpeg",
+          "genericItemId" : 579242,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495060.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84775-1754681731646-11",
+          "resolution" : "960x1280",
+          "iconName" : "2495060_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "autoZoomLevel" : 1.5,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "d27a383c-4b0a-41e5-8b25-bee7224a226a",
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1760737329351_23" : {
+        "slides" : [ {
+          "globalId" : 2495084,
+          "label" : "Imagen-de-WhatsApp-2024-03-14-a-las-15.46.13_067ec7d0.jpg",
+          "genericItemId" : 579314,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495084.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84857-1754684270887-0",
+          "resolution" : "1200x1600",
+          "iconName" : "2495084_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495085,
+          "label" : "Imagen%20de%20WhatsApp%202024-03-14%20a%20las%2015.46.14_20dcd677.jpg",
+          "genericItemId" : 579317,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495085.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84857-1754684270887-1",
+          "resolution" : "1200x1600",
+          "iconName" : "2495085_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "autoZoomLevel" : 1.5
+        }
+      },
+      "plugin-slider-1760737329393_24" : {
+        "slides" : [ {
+          "globalId" : 2495077,
+          "label" : "2.jpeg",
+          "genericItemId" : 579293,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495077.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84829-1754683516154-0",
+          "resolution" : "960x1280",
+          "iconName" : "2495077_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495078,
+          "label" : "1.jpeg",
+          "genericItemId" : 579296,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495078.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84829-1754683516154-1",
+          "resolution" : "960x1280",
+          "iconName" : "2495078_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495079,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.33.31%20AM.jpeg",
+          "genericItemId" : 579299,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495079.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84829-1754683516154-2",
+          "resolution" : "1048x1280",
+          "iconName" : "2495079_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495080,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2011.31.30%20AM.jpeg",
+          "genericItemId" : 579302,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495080.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84829-1754683516154-3",
+          "resolution" : "960x1280",
+          "iconName" : "2495080_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495081,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2010.37.22%20AM.jpeg",
+          "genericItemId" : 579305,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495081.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84829-1754683516154-4",
+          "resolution" : "960x1280",
+          "iconName" : "2495081_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495082,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2010.37.22%20AM%20(2).jpeg",
+          "genericItemId" : 579308,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495082.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84829-1754683516154-5",
+          "resolution" : "1280x960",
+          "iconName" : "2495082_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495083,
+          "label" : "WhatsApp%20Image%202024-12-02%20at%2010.37.22%20AM%20(1).jpeg",
+          "genericItemId" : 579311,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495083.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84829-1754683516154-6",
+          "resolution" : "607x1280",
+          "iconName" : "2495083_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : true
+        }
+      },
+      "plugin-slider-1760737329436_25" : {
+        "slides" : [ {
+          "globalId" : 2495070,
+          "label" : "Imagen%20de%20WhatsApp%202024-12-04%20a%20las%2012.11.07_d10ed60d.jpg",
+          "genericItemId" : 579272,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495070.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84804-1754682235158-0",
+          "resolution" : "1280x960",
+          "iconName" : "2495070_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495071,
+          "label" : "Imagen%20de%20WhatsApp%202024-12-04%20a%20las%2012.11.07_8958ec4f.jpg",
+          "genericItemId" : 579275,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495071.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84804-1754682235158-1",
+          "resolution" : "960x1280",
+          "iconName" : "2495071_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495072,
+          "label" : "Imagen%20de%20WhatsApp%202024-12-04%20a%20las%2012.11.07_31e2e35d.jpg",
+          "genericItemId" : 579278,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495072.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84804-1754682235158-2",
+          "resolution" : "960x1280",
+          "iconName" : "2495072_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495073,
+          "label" : "Imagen%20de%20WhatsApp%202024-12-04%20a%20las%2012.11.07_15f1896a.jpg",
+          "genericItemId" : 579281,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495073.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84804-1754682235158-3",
+          "resolution" : "960x1280",
+          "iconName" : "2495073_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495074,
+          "label" : "Imagen%20de%20WhatsApp%202024-12-04%20a%20las%2012.11.06_a838cf29.jpg",
+          "genericItemId" : 579284,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495074.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84804-1754682235158-4",
+          "resolution" : "960x1280",
+          "iconName" : "2495074_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495075,
+          "label" : "Imagen%20de%20WhatsApp%202024-12-04%20a%20las%2012.11.06_7a317be4.jpg",
+          "genericItemId" : 579287,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495075.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84804-1754682235158-5",
+          "resolution" : "960x1280",
+          "iconName" : "2495075_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2495076,
+          "label" : "Imagen%20de%20WhatsApp%202024-12-04%20a%20las%2012.11.06_62c4e1d4.jpg",
+          "genericItemId" : 579290,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2495076.webp",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "84804-1754682235158-6",
+          "resolution" : "1280x960",
+          "iconName" : "2495076_cover.jpg",
+          "resolutions" : [ {
+            "width" : 1024,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "webp",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      }
+    },
+    "dynamicContents" : [ ]
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(255, 255, 255, 1.0)"
+      }
+    },
+    "id" : "75a0118a-b5cb-422c-8ae1-f033aec41b25",
+    "isTransparent" : false,
+    "showAlone" : true,
+    "showAloneSide" : "center",
+    "height" : 1200,
+    "dynamicContents" : [ ]
+  } ],
+  "pluginVersion" : "3.69.7"
+}

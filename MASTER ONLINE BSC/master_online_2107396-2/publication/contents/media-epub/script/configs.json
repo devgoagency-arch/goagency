@@ -1,0 +1,2123 @@
+{
+  "generalData" : {
+    "bgStyle" : { },
+    "editablePublication" : { },
+    "activePageOffset" : 17
+  },
+  "pagesData" : [ {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundMedia" : {
+          "relUrl" : "${media}2091414.jpg",
+          "label" : "portada-bsc-2023-copy_7.jpg",
+          "genericItemId" : 532245,
+          "globalId" : 2091414,
+          "type" : "IMAGE"
+        }
+      }
+    },
+    "isTransparent" : true,
+    "showAlone" : false,
+    "height" : 1200
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundMedia" : {
+          "relUrl" : "${media}2091413.jpg",
+          "label" : "fondo-01-copy_1.jpg",
+          "genericItemId" : 532241,
+          "globalId" : 2091413,
+          "type" : "IMAGE"
+        }
+      }
+    },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1719526012754_1" : {
+        "slides" : [ {
+          "globalId" : 2107364,
+          "label" : "grandeslogros1-copy_2.jpg",
+          "genericItemId" : 535655,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2107364.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "50622-1717798631336-0",
+          "resolution" : "1600x1067",
+          "iconName" : "2107364_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2107365,
+          "label" : "grandeslogros-copy_2.jpg",
+          "genericItemId" : 535658,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2107365.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "50622-1717798631336-1",
+          "resolution" : "1600x1067",
+          "iconName" : "2107365_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2107366,
+          "label" : "Grupal-baja.jpg",
+          "genericItemId" : 535661,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2107366.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "50622-1717798646133-0",
+          "resolution" : "1200x800",
+          "iconName" : "2107366_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "scaleImage" : true,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      }
+    }
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundMedia" : {
+          "relUrl" : "${media}2091413.jpg",
+          "label" : "fondo-01-copy_1.jpg",
+          "genericItemId" : 532241,
+          "globalId" : 2091413,
+          "type" : "IMAGE"
+        }
+      }
+    },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundMedia" : {
+          "relUrl" : "${media}2091413.jpg",
+          "label" : "fondo-01-copy_1.jpg",
+          "genericItemId" : 532241,
+          "globalId" : 2091413,
+          "type" : "IMAGE"
+        }
+      }
+    },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1719526013461_11" : {
+        "slides" : [ {
+          "globalId" : 2096474,
+          "label" : "Evento%2025%20an%CC%83os3.jpeg",
+          "genericItemId" : 532949,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2096474.jpeg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "42762-1716564429643-1",
+          "resolution" : "1600x1200",
+          "iconName" : "2096474_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2096475,
+          "label" : "Evento%2025%20an%CC%83os2.jpeg",
+          "genericItemId" : 532952,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2096475.jpeg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "42762-1716564429643-2",
+          "resolution" : "1600x1200",
+          "iconName" : "2096475_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      }
+    }
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundMedia" : {
+          "relUrl" : "${media}2091413.jpg",
+          "label" : "fondo-01-copy_1.jpg",
+          "genericItemId" : 532241,
+          "globalId" : 2091413,
+          "type" : "IMAGE"
+        }
+      }
+    },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1719526013353_9" : {
+        "slides" : [ {
+          "globalId" : 2097359,
+          "label" : "boston-scientific_portada_vf-(3)-copy_1.jpg",
+          "genericItemId" : 533076,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097359.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "44621-1716665850701-0",
+          "resolution" : "1600x1131",
+          "iconName" : "2097359_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097360,
+          "label" : "libro25ancc83os-copy_6.jpg",
+          "genericItemId" : 533079,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097360.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "44621-1716665850701-1",
+          "resolution" : "1600x1067",
+          "iconName" : "2097360_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      }
+    }
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1719526013328_8" : {
+        "slides" : [ {
+          "globalId" : 2097361,
+          "label" : "certificacionboston120(1)-copy_1.jpg",
+          "genericItemId" : 533084,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097361.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "44668-1716668873459-0",
+          "resolution" : "2000x1333",
+          "iconName" : "2097361_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "autoZoomLevel" : 1.5,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true
+        }
+      }
+    }
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1719526013433_10" : {
+        "slides" : [ {
+          "globalId" : 2096491,
+          "label" : "He%CC%81roes2.jpg",
+          "genericItemId" : 533016,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2096491.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "44322-1716659652316-0",
+          "resolution" : "1200x1600",
+          "iconName" : "2096491_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2096492,
+          "label" : "He%CC%81roes1.jpg",
+          "genericItemId" : 533019,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2096492.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "44322-1716659652316-1",
+          "resolution" : "1600x1200",
+          "iconName" : "2096492_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2096493,
+          "label" : "He%CC%81roes.jpg",
+          "genericItemId" : 533022,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2096493.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "44322-1716659652316-2",
+          "resolution" : "1280x960",
+          "iconName" : "2096493_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2096494,
+          "label" : "Siembra%20a%CC%81rboles.jpg",
+          "genericItemId" : 533025,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2096494.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "44322-1716659652316-3",
+          "resolution" : "768x1024",
+          "iconName" : "2096494_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2096495,
+          "label" : "SiembraArboles.jpg",
+          "genericItemId" : 533028,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2096495.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "44322-1716659652316-4",
+          "resolution" : "768x1024",
+          "iconName" : "2096495_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "scaleImage" : true,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true,
+          "autoZoomLevel" : 1.5
+        }
+      }
+    }
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1719526013274_7" : {
+        "slides" : [ {
+          "globalId" : 2097377,
+          "label" : "gafasexpert-link-copy_1.jpg",
+          "genericItemId" : 533144,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097377.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "45358-1716771655154-0",
+          "resolution" : "1600x902",
+          "iconName" : "2097377_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097378,
+          "label" : "gafas2-copy_1.jpg",
+          "genericItemId" : 533147,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097378.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "45358-1716771655154-1",
+          "resolution" : "1600x902",
+          "iconName" : "2097378_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097379,
+          "label" : "gafas3-copy_1.jpg",
+          "genericItemId" : 533150,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097379.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "45358-1716771655154-2",
+          "resolution" : "1600x902",
+          "iconName" : "2097379_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "autoZoomLevel" : 1.5,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true
+        }
+      }
+    }
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1719526013217_6" : {
+        "slides" : [ {
+          "globalId" : 2097380,
+          "label" : "ShopNCare.jpg",
+          "genericItemId" : 533153,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097380.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "45459-1716772413217-0",
+          "resolution" : "1600x1067",
+          "iconName" : "2097380_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097381,
+          "label" : "ShopNCare1.jpg",
+          "genericItemId" : 533156,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097381.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "45459-1716772413217-1",
+          "resolution" : "1600x1067",
+          "iconName" : "2097381_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097382,
+          "label" : "ShopNCare2.jpg",
+          "genericItemId" : 533159,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097382.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "45459-1716772413217-2",
+          "resolution" : "1600x1067",
+          "iconName" : "2097382_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "autoZoomLevel" : 1.5,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true
+        }
+      }
+    }
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1719526013188_5" : {
+        "slides" : [ {
+          "globalId" : 2097383,
+          "label" : "BostonLos-Andes3.jpg",
+          "genericItemId" : 533171,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097383.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46066-1716777443778-0",
+          "resolution" : "1600x902",
+          "iconName" : "2097383_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097384,
+          "label" : "BostonLosAndes2.jpg",
+          "genericItemId" : 533174,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097384.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46066-1716777443778-1",
+          "resolution" : "1600x902",
+          "iconName" : "2097384_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097385,
+          "label" : "BostonLos-Andes.jpg",
+          "genericItemId" : 533177,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097385.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46066-1716777443778-2",
+          "resolution" : "1600x902",
+          "iconName" : "2097385_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097386,
+          "label" : "DSC08384-(1).jpg",
+          "genericItemId" : 533180,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097386.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46066-1716777443778-3",
+          "resolution" : "1600x902",
+          "iconName" : "2097386_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "autoZoomLevel" : 1.5,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true
+        }
+      }
+    }
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1719526013134_4" : {
+        "slides" : [ {
+          "globalId" : 2097550,
+          "label" : "saludalterritorio4-copy_1.jpeg",
+          "genericItemId" : 533226,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097550.jpeg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46652-1716786072152-2",
+          "resolution" : "1600x900",
+          "iconName" : "2097550_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097398,
+          "label" : "saludalterritorio-copy_1.jpeg",
+          "genericItemId" : 533220,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097398.jpeg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46652-1716786072152-0",
+          "resolution" : "1600x1200",
+          "iconName" : "2097398_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097399,
+          "label" : "saludalterritorio(1)-copy_1.jpeg",
+          "genericItemId" : 533223,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097399.jpeg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46652-1716786072152-1",
+          "resolution" : "1600x900",
+          "iconName" : "2097399_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097551,
+          "label" : "saludalterritorio3-copy_1.jpeg",
+          "genericItemId" : 533229,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097551.jpeg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46652-1716786072152-3",
+          "resolution" : "1600x1200",
+          "iconName" : "2097551_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097552,
+          "label" : "saludalterritorio2-copy_1.jpeg",
+          "genericItemId" : 533232,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097552.jpeg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46652-1716786072152-4",
+          "resolution" : "899x1599",
+          "iconName" : "2097552_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097555,
+          "label" : "saludalterritorio1-copy_1.jpeg",
+          "genericItemId" : 533241,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097555.jpeg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46652-1716786072152-7",
+          "resolution" : "1600x900",
+          "iconName" : "2097555_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097556,
+          "label" : "saludalterritorio(2)-copy_1.jpeg",
+          "genericItemId" : 533244,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097556.jpeg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46652-1716786072152-8",
+          "resolution" : "1600x900",
+          "iconName" : "2097556_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097557,
+          "label" : "whatsapp20image202024-04-2320at204.40.3120pm-copy_1.jpeg",
+          "genericItemId" : 533247,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097557.jpeg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46652-1716786072152-9",
+          "resolution" : "1600x1200",
+          "iconName" : "2097557_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097558,
+          "label" : "whatsapp20image202024-04-2320at204.40.3020pm-copy_1.jpeg",
+          "genericItemId" : 533250,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097558.jpeg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46652-1716786072152-10",
+          "resolution" : "1600x900",
+          "iconName" : "2097558_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "autoZoomLevel" : 1.5,
+          "arrowsVisible" : true,
+          "fullscreenIcon" : true
+        }
+      }
+    }
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1719526013108_3" : {
+        "slides" : [ {
+          "globalId" : 2097597,
+          "label" : "PremioAndi.jpg",
+          "genericItemId" : 533476,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097597.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46921-1716850684460-0",
+          "resolution" : "1600x900",
+          "iconName" : "2097597_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097598,
+          "label" : "PremioAndi2.jpg",
+          "genericItemId" : 533479,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097598.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46921-1716850684460-1",
+          "resolution" : "1600x900",
+          "iconName" : "2097598_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2097599,
+          "label" : "PremioAndi3.jpg",
+          "genericItemId" : 533482,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2097599.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "46921-1716850684460-2",
+          "resolution" : "1600x900",
+          "iconName" : "2097599_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "autoZoomLevel" : 1.5,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true
+        }
+      }
+    }
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200,
+    "sliders" : {
+      "plugin-slider-1719526013034_2" : {
+        "slides" : [ {
+          "globalId" : 2100979,
+          "label" : "bienestar1-copy_1.jpg",
+          "genericItemId" : 533925,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100979.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-0",
+          "resolution" : "1924x1283",
+          "iconName" : "2100979_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100982,
+          "label" : "bienestar4-sala-lactancia-copy_1.jpg",
+          "genericItemId" : 533934,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100982.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-3",
+          "resolution" : "1924x1283",
+          "iconName" : "2100982_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100983,
+          "label" : "bienestar5-copy_1.jpg",
+          "genericItemId" : 533937,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100983.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-4",
+          "resolution" : "1924x1283",
+          "iconName" : "2100983_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100984,
+          "label" : "bienestar6-copy_1.jpg",
+          "genericItemId" : 533940,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100984.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-5",
+          "resolution" : "1924x1283",
+          "iconName" : "2100984_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100985,
+          "label" : "bienestar7-copy_1.jpg",
+          "genericItemId" : 533943,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100985.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-6",
+          "resolution" : "1924x1283",
+          "iconName" : "2100985_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100986,
+          "label" : "bienestar8-copy_1.jpg",
+          "genericItemId" : 533946,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100986.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-7",
+          "resolution" : "1924x1283",
+          "iconName" : "2100986_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100987,
+          "label" : "bienestar-9-copy_1.jpg",
+          "genericItemId" : 533949,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100987.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-8",
+          "resolution" : "1924x1283",
+          "iconName" : "2100987_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100988,
+          "label" : "bienestar10-creatividad-copy_1.jpg",
+          "genericItemId" : 533952,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100988.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-9",
+          "resolution" : "1924x1283",
+          "iconName" : "2100988_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100989,
+          "label" : "bienestar11-creatividad-copy_1.jpg",
+          "genericItemId" : 533955,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100989.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-10",
+          "resolution" : "1924x1283",
+          "iconName" : "2100989_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100990,
+          "label" : "bienestar12-creatividad-copy_1.jpg",
+          "genericItemId" : 533958,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100990.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-11",
+          "resolution" : "1924x1283",
+          "iconName" : "2100990_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100991,
+          "label" : "inspirationweek-copy_1.jpg",
+          "genericItemId" : 533961,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100991.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-12",
+          "resolution" : "765x1016",
+          "iconName" : "2100991_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100992,
+          "label" : "inspiritationweek1-copy_1.jpg",
+          "genericItemId" : 533964,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100992.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-13",
+          "resolution" : "1498x1000",
+          "iconName" : "2100992_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        }, {
+          "globalId" : 2100993,
+          "label" : "inspirationweek2-copy_1.jpg",
+          "genericItemId" : 533967,
+          "parentDriveGId" : null,
+          "relUrl" : "${media}2100993.jpg",
+          "externalRelUrl" : "",
+          "isExternalLink" : false,
+          "type" : "IMAGE",
+          "size" : -1,
+          "id" : "49659-1717098098582-14",
+          "resolution" : "1000x1498",
+          "iconName" : "2100993_box-720x0.jpg",
+          "resolutions" : [ {
+            "width" : 1920,
+            "height" : 1440,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 360,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 960,
+            "height" : 720,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          }, {
+            "width" : 720,
+            "height" : 0,
+            "box" : true,
+            "extension" : "jpg",
+            "ignoreUpscale" : true
+          } ]
+        } ],
+        "settings" : {
+          "autoplay" : true,
+          "autoplayDelay" : 5,
+          "autoZoom" : false,
+          "fullscreenIcon" : true,
+          "arrowsVisible" : true,
+          "autoZoomLevel" : 1.5
+        }
+      }
+    }
+  }, {
+    "bgStyle" : { },
+    "isTransparent" : false,
+    "showAlone" : false,
+    "height" : 1200
+  }, {
+    "bgStyle" : {
+      "epubStyle" : {
+        "backgroundColor" : "rgba(0, 70, 127, 1.0)"
+      }
+    },
+    "isTransparent" : false,
+    "showAlone" : true,
+    "showAloneSide" : "center",
+    "height" : 1200
+  } ],
+  "pluginVersion" : "3.63.3"
+}

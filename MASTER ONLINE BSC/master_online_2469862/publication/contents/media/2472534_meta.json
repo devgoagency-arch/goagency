@@ -1,0 +1,48 @@
+{
+  "id" : 2472534,
+  "type" : 4,
+  "src" : "$media$2472534.webp",
+  "icon" : "$media$2472534.webp",
+  "label" : "Why%20We%20EKOS%201.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-04 23:25:57",
+  "lastUpdateDate" : "2025-07-04 23:25:58",
+  "beginDate" : "2025-07-04 23:25:57",
+  "version" : 1,
+  "name" : "why20we20ekos201.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2472534.webp",
+  "originalFileSize" : 146580,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2472534" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "900x1600"
+}

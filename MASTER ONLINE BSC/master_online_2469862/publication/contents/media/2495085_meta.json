@@ -1,0 +1,48 @@
+{
+  "id" : 2495085,
+  "type" : 4,
+  "src" : "$media$2495085.webp",
+  "icon" : "$media$2495085.webp",
+  "label" : "Imagen%20de%20WhatsApp%202024-03-14%20a%20las%2015.46.14_20dcd677.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-08-08 20:17:57",
+  "lastUpdateDate" : "2025-08-08 20:17:58",
+  "beginDate" : "2025-08-08 20:17:57",
+  "version" : 1,
+  "name" : "imagen20de20whatsapp202024-03-1420a20las2015.46.14_20dcd677.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2495085.webp",
+  "originalFileSize" : 74412,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2495085" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1200x1600"
+}

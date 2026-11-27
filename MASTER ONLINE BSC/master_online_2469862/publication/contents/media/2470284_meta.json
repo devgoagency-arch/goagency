@@ -1,0 +1,39 @@
+{
+  "id" : 2470284,
+  "type" : 5,
+  "src" : "$media$2470284.mp4",
+  "icon" : "$media$2470284/cover.jpg",
+  "label" : "ambiental20(1)-copy_1.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-02 05:52:41",
+  "lastUpdateDate" : "2025-07-02 05:52:43",
+  "beginDate" : "2025-07-02 05:52:41",
+  "version" : 1,
+  "name" : "ambiental20(1)-copy_1.mp4",
+  "parent" : 2469861,
+  "originalFile" : "2470284.mp4",
+  "originalFileSize" : 23039913,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2470284" : "p_2470284"
+  },
+  "resolutions" : {
+    "p_2470284" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1080,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 2226321,
+  "duration" : 82.48,
+  "resolution" : "1080x607",
+  "status" : "LIVE"
+}

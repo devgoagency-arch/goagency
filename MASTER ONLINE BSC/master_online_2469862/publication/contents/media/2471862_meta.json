@@ -1,0 +1,48 @@
+{
+  "id" : 2471862,
+  "type" : 4,
+  "src" : "$media$2471862.webp",
+  "icon" : "$media$2471862.webp",
+  "label" : "DSC_0122.JPG",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-03 19:36:51",
+  "lastUpdateDate" : "2025-07-03 19:36:53",
+  "beginDate" : "2025-07-03 19:36:51",
+  "version" : 1,
+  "name" : "dsc_0122.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2471862.webp",
+  "originalFileSize" : 80906,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2471862" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "2000x1334"
+}

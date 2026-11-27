@@ -1,0 +1,39 @@
+{
+  "id" : 2107646,
+  "type" : 5,
+  "src" : "$media$2107646.mp4",
+  "icon" : "$media$2107646/cover.jpg",
+  "label" : "SamirKattour%20(1).mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-11 02:22:09",
+  "lastUpdateDate" : "2024-06-11 02:22:10",
+  "beginDate" : "2024-06-11 02:22:09",
+  "version" : 1,
+  "name" : "samirkattour20(1).mp4",
+  "parent" : 1766362,
+  "originalFile" : "2107646.mp4",
+  "originalFileSize" : 11812663,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2107646" : "p_2107646"
+  },
+  "resolutions" : {
+    "p_2107646" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1080,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 1995895,
+  "duration" : 46.903,
+  "resolution" : "1080x607",
+  "status" : "LIVE"
+}

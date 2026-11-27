@@ -1,0 +1,39 @@
+{
+  "id" : 2108808,
+  "type" : 5,
+  "src" : "$media$2108808.mp4",
+  "icon" : "$media$2108808/cover.jpg",
+  "label" : "VivianaEscobar1.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-12 13:18:20",
+  "lastUpdateDate" : "2024-06-12 13:18:21",
+  "beginDate" : "2024-06-12 13:18:20",
+  "version" : 1,
+  "name" : "vivianaescobar1.mp4",
+  "parent" : 1766362,
+  "originalFile" : "2108808.mp4",
+  "originalFileSize" : 8023090,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2108808" : "p_2108808"
+  },
+  "resolutions" : {
+    "p_2108808" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 848,
+        "height" : 480,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 1501081,
+  "duration" : 42.492517,
+  "resolution" : "848x480",
+  "status" : "LIVE"
+}

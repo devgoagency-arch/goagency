@@ -1,0 +1,54 @@
+{
+  "id" : 2097550,
+  "type" : 4,
+  "src" : "$media$2097550.jpeg",
+  "icon" : "$media$2097550.jpeg",
+  "label" : "saludalterritorio4-copy_1.jpeg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-05-27 05:01:19",
+  "lastUpdateDate" : "2024-05-27 05:01:20",
+  "beginDate" : "2024-05-27 05:01:19",
+  "version" : 1,
+  "name" : "saludalterritorio4-copy_1.jpeg",
+  "parent" : 1766362,
+  "originalFile" : "2097550.jpeg",
+  "originalFileSize" : 182398,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2097550" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1600x900"
+}

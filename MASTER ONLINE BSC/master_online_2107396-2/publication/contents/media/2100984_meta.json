@@ -1,0 +1,54 @@
+{
+  "id" : 2100984,
+  "type" : 4,
+  "src" : "$media$2100984.jpg",
+  "icon" : "$media$2100984.jpg",
+  "label" : "bienestar6-copy_1.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-05-30 19:41:55",
+  "lastUpdateDate" : "2024-05-30 19:41:55",
+  "beginDate" : "2024-05-30 19:41:55",
+  "version" : 1,
+  "name" : "bienestar6-copy_1.jpg",
+  "parent" : 1766362,
+  "originalFile" : "2100984.jpg",
+  "originalFileSize" : 436935,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2100984" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1924x1283"
+}

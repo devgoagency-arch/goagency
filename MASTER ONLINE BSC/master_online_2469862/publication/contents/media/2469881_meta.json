@@ -1,0 +1,48 @@
+{
+  "id" : 2469881,
+  "type" : 4,
+  "src" : "$media$2469881.webp",
+  "icon" : "$media$2469881.webp",
+  "label" : "voluntariado-1.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-01 15:21:23",
+  "lastUpdateDate" : "2025-07-01 15:21:25",
+  "beginDate" : "2025-07-01 15:21:23",
+  "version" : 1,
+  "name" : "voluntariado-1.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2469881.webp",
+  "originalFileSize" : 120894,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2469881" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1280x960"
+}

@@ -1,0 +1,48 @@
+{
+  "id" : 2472539,
+  "type" : 4,
+  "src" : "$media$2472539.webp",
+  "icon" : "$media$2472539.webp",
+  "label" : "Cardiovid%202.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-04 23:26:18",
+  "lastUpdateDate" : "2025-07-04 23:26:19",
+  "beginDate" : "2025-07-04 23:26:18",
+  "version" : 1,
+  "name" : "cardiovid202.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2472539.webp",
+  "originalFileSize" : 160870,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2472539" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1280x960"
+}

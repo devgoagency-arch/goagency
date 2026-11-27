@@ -1,0 +1,54 @@
+{
+  "id" : 2097378,
+  "type" : 4,
+  "src" : "$media$2097378.jpg",
+  "icon" : "$media$2097378.jpg",
+  "label" : "gafas2-copy_1.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-05-27 01:01:02",
+  "lastUpdateDate" : "2024-05-27 01:01:02",
+  "beginDate" : "2024-05-27 01:01:02",
+  "version" : 1,
+  "name" : "gafas2-copy_1.jpg",
+  "parent" : 1766362,
+  "originalFile" : "2097378.jpg",
+  "originalFileSize" : 197517,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2097378" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1600x902"
+}

@@ -1,0 +1,54 @@
+{
+  "id" : 2097381,
+  "type" : 4,
+  "src" : "$media$2097381.jpg",
+  "icon" : "$media$2097381.jpg",
+  "label" : "ShopNCare1.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-05-27 01:13:37",
+  "lastUpdateDate" : "2024-05-27 01:13:37",
+  "beginDate" : "2024-05-27 01:13:37",
+  "version" : 1,
+  "name" : "shopncare1.jpg",
+  "parent" : 1766362,
+  "originalFile" : "2097381.jpg",
+  "originalFileSize" : 217512,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2097381" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1600x1067"
+}

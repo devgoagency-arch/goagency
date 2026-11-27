@@ -1,0 +1,39 @@
+{
+  "id" : 2108807,
+  "type" : 5,
+  "src" : "$media$2108807.mp4",
+  "icon" : "$media$2108807/cover.jpg",
+  "label" : "GustavoBetancourt1.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-12 13:17:55",
+  "lastUpdateDate" : "2024-06-12 13:17:56",
+  "beginDate" : "2024-06-12 13:17:55",
+  "version" : 1,
+  "name" : "gustavobetancourt1.mp4",
+  "parent" : 1766362,
+  "originalFile" : "2108807.mp4",
+  "originalFileSize" : 21912858,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2108807" : "p_2108807"
+  },
+  "resolutions" : {
+    "p_2108807" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1280,
+        "height" : 720,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 2983812,
+  "duration" : 58.560726,
+  "resolution" : "1080x607",
+  "status" : "LIVE"
+}

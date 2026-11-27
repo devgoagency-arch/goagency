@@ -1,0 +1,48 @@
+{
+  "id" : 2470270,
+  "type" : 4,
+  "src" : "$media$2470270.webp",
+  "icon" : "$media$2470270.webp",
+  "label" : "IDEAction_3.JPG",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-02 00:58:50",
+  "lastUpdateDate" : "2025-07-02 00:58:53",
+  "beginDate" : "2025-07-02 00:58:50",
+  "version" : 1,
+  "name" : "ideaction_3.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2470270.webp",
+  "originalFileSize" : 217980,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2470270" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "2000x1500"
+}

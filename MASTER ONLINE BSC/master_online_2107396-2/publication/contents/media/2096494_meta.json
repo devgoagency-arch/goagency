@@ -1,0 +1,54 @@
+{
+  "id" : 2096494,
+  "type" : 4,
+  "src" : "$media$2096494.jpg",
+  "icon" : "$media$2096494.jpg",
+  "label" : "Siembra%20a%CC%81rboles.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-05-25 17:54:24",
+  "lastUpdateDate" : "2024-05-25 17:54:24",
+  "beginDate" : "2024-05-25 17:54:24",
+  "version" : 1,
+  "name" : "siembra20acc81rboles.jpg",
+  "parent" : 1766362,
+  "originalFile" : "2096494.jpg",
+  "originalFileSize" : 227947,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2096494" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "768x1024"
+}

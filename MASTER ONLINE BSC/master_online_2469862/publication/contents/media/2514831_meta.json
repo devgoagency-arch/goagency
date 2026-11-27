@@ -1,0 +1,39 @@
+{
+  "id" : 2514831,
+  "type" : 5,
+  "src" : "$media$2514831.mp4",
+  "icon" : "$media$2514831/cover.jpg",
+  "label" : "endobariatria-copy_1.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-09-26 14:25:06",
+  "lastUpdateDate" : "2025-09-26 14:25:07",
+  "beginDate" : "2025-09-26 14:25:06",
+  "version" : 1,
+  "name" : "endobariatria-copy_1.mp4",
+  "parent" : 2469861,
+  "originalFile" : "2514831.mp4",
+  "originalFileSize" : 95355845,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2514831" : "p_2514831"
+  },
+  "resolutions" : {
+    "p_2514831" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1080,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 10568594,
+  "duration" : 72.106667,
+  "resolution" : "1080x607",
+  "status" : "LIVE"
+}

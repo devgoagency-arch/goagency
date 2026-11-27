@@ -1,0 +1,39 @@
+{
+  "id" : 2108809,
+  "type" : 5,
+  "src" : "$media$2108809.mp4",
+  "icon" : "$media$2108809/cover.jpg",
+  "label" : "LuisNieto1.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-12 13:18:34",
+  "lastUpdateDate" : "2024-06-12 13:18:36",
+  "beginDate" : "2024-06-12 13:18:34",
+  "version" : 1,
+  "name" : "luisnieto1.mp4",
+  "parent" : 1766362,
+  "originalFile" : "2108809.mp4",
+  "originalFileSize" : 10631072,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2108809" : "p_2108809"
+  },
+  "resolutions" : {
+    "p_2108809" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 848,
+        "height" : 480,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 1502621,
+  "duration" : 56.35483,
+  "resolution" : "848x480",
+  "status" : "LIVE"
+}

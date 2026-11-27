@@ -1,0 +1,48 @@
+{
+  "id" : 2469872,
+  "type" : 4,
+  "src" : "$media$2469872.webp",
+  "icon" : "$media$2469872.webp",
+  "label" : "03-great.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-01 15:19:24",
+  "lastUpdateDate" : "2025-07-01 15:19:25",
+  "beginDate" : "2025-07-01 15:19:24",
+  "version" : 1,
+  "name" : "03-great.jpg.webp",
+  "parent" : 2469861,
+  "originalFile" : "2469872.webp",
+  "originalFileSize" : 75950,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2469872" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1280x960"
+}

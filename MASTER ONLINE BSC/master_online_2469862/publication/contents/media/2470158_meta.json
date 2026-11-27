@@ -1,0 +1,48 @@
+{
+  "id" : 2470158,
+  "type" : 4,
+  "src" : "$media$2470158.webp",
+  "icon" : "$media$2470158.webp",
+  "label" : "tierra-verde-2.jpg-copy_1.webp",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-07-01 16:01:57",
+  "lastUpdateDate" : "2025-07-01 16:01:59",
+  "beginDate" : "2025-07-01 16:01:57",
+  "version" : 1,
+  "name" : "tierra-verde-2.jpg-copy_1.webp",
+  "parent" : 2469861,
+  "originalFile" : "2470158.webp",
+  "originalFileSize" : 227104,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2470158" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1280x853"
+}

@@ -1,0 +1,39 @@
+{
+  "id" : 2108810,
+  "type" : 5,
+  "src" : "$media$2108810.mp4",
+  "icon" : "$media$2108810/cover.jpg",
+  "label" : "LinaRios1.mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-12 13:19:06",
+  "lastUpdateDate" : "2024-06-12 13:19:07",
+  "beginDate" : "2024-06-12 13:19:06",
+  "version" : 1,
+  "name" : "linarios1.mp4",
+  "parent" : 1766362,
+  "originalFile" : "2108810.mp4",
+  "originalFileSize" : 12302272,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2108810" : "p_2108810"
+  },
+  "resolutions" : {
+    "p_2108810" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 848,
+        "height" : 480,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 1499519,
+  "duration" : 65.503492,
+  "resolution" : "848x480",
+  "status" : "LIVE"
+}

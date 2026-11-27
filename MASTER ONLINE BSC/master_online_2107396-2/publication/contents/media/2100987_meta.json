@@ -1,0 +1,54 @@
+{
+  "id" : 2100987,
+  "type" : 4,
+  "src" : "$media$2100987.jpg",
+  "icon" : "$media$2100987.jpg",
+  "label" : "bienestar-9-copy_1.jpg",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-05-30 19:42:04",
+  "lastUpdateDate" : "2024-05-30 19:42:05",
+  "beginDate" : "2024-05-30 19:42:04",
+  "version" : 1,
+  "name" : "bienestar-9-copy_1.jpg",
+  "parent" : 1766362,
+  "originalFile" : "2100987.jpg",
+  "originalFileSize" : 681648,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2100987" : "default"
+  },
+  "resolutions" : {
+    "default" : {
+      "supported" : [ "jpg", "tif", "gif", "png", "jpeg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1440,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 960,
+        "height" : 720,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1924x1283"
+}

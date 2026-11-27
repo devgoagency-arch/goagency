@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <menu_config>
+    <mode name="default">
+      <menu name="menu-left">
+        <element name="menu"/>
+      </menu>
+      <menu name="menu-center">
+        <element name="logo">
+          <file url="${media}1449587.png"/>
+        </element>
+      </menu>
+      <menu name="menu-burger">
+        <element name="documentback"/>
+        <element name="share_btn"/>
+        <element name="thumbnails_btn"/>
+        <element name="pdf_btn"/>
+        <element name="fullscreen_btn"/>
+        <element name="search_btn"/>
+      </menu>
+      <menu name="menu-right"/>
+    </mode>
+    <mode name="desktop">
+      <panel_view_control enable="true">
+        <element enable="true" name="page_range"/>
+        <element enable="true" name="zoom_less"/>
+        <element enable="true" name="zoom_range"/>
+        <element enable="true" name="zoom_more"/>
+        <element enable="true" name="fullscreen_toggle"/>
+        <element enable="true" name="zoom_reset"/>
+      </panel_view_control>
+      <menu name="menu-burger">
+        <element name="documentback"/>
+        <element name="share_btn"/>
+        <element name="thumbnails_btn"/>
+        <element name="pdf_btn"/>
+        <element name="fullscreen_btn"/>
+        <element name="search_btn"/>
+      </menu>
+      <menu name="menu-center">
+        <element name="page_control"/>
+        <element name="zoom_btn"/>
+      </menu>
+      <menu name="menu-left">
+        <element label="Logo barra superior 1" name="logo">
+          <file url="${media}1449587.png"/>
+        </element>
+        <element param="1" image="${media}2120063.jpg" label="INFORME ANUAL" target="openSameTab" name="custom" type="goToPage"/>
+      </menu>
+      <menu name="menu-right">
+        <element label="SUMARIO" name="summary_btn">
+          <file url="${media}1456882.jpg"/>
+        </element>
+        <element name="search_btn"/>
+        <element name="share_btn"/>
+        <element name="fullscreen_btn"/>
+      </menu>
+    </mode>
+    <mode name="tablet">
+      <menu name="menu-burger">
+        <element name="documentback"/>
+        <element name="share_btn"/>
+        <element name="thumbnails_btn"/>
+        <element name="pdf_btn"/>
+        <element name="fullscreen_btn"/>
+        <element name="search_btn"/>
+      </menu>
+      <menu name="menu-center">
+        <element name="logo">
+          <file url="${media}1449587.png"/>
+        </element>
+      </menu>
+      <menu name="menu-left">
+        <element name="menu"/>
+      </menu>
+      <menu name="menu-right">
+        <element name="pagemark_btn"/>
+        <element name="share_btn"/>
+        <element name="thumbnails_btn"/>
+      </menu>
+    </mode>
+    <mode name="mobile">
+      <menu name="menu-burger">
+        <element name="documentback"/>
+        <element name="share_btn"/>
+        <element name="thumbnails_btn"/>
+        <element name="pdf_btn"/>
+        <element name="fullscreen_btn"/>
+        <element name="search_btn"/>
+      </menu>
+      <menu name="menu-center">
+        <element name="logo">
+          <file url="${media}1449587.png"/>
+        </element>
+      </menu>
+      <menu name="menu-left">
+        <element name="menu"/>
+      </menu>
+      <menu name="menu-right"/>
+    </mode>
+  </menu_config>
+  <modules>
+    <mode name="default">
+      <module asynchronous="true" enable="true" parameters="{           url:'',           text: '',           style: {               left: 'auto',               right: '10px',               top: 'auto',               bottom: '10px',               fontSize: '9px',               color:'rgba(0,0,0,1)'             }           }" path="./publication/mobile/modules/customBrand" userAgentFilter="desktop" name="CustomBrand" version="1.0.0"><![CDATA[<a href="{{url}}" target="_blank">{{text}}</a>]]></module>
+      <module asynchronous="true" enable="true" parameters="{}" path="./publication/mobile/modules/adminApi" userAgentFilter="backofficeMode" name="adminApi" version="1.0.0">
+      </module>
+      <module asynchronous="true" enable="true" parameters="{           matchHash: 'welcome',           param: 'http://webpublication.fr/',           id: 'webpublication.fr',           theme: 'theater',           animation: 'none',           header: 'none'         }" path="./publication/mobile/modules/routerLightbox" userAgentFilter="tab|mobile|desktop|phablet" name="lightbox-welcome" version="1.0.0">
+      </module>
+    </mode>
+  </modules>
+  <template>
+    <asset url="${template}config.xml" name="config"/>
+    <asset url="${template}ui.xml" name="interface"/>
+    <asset url="${template}styles.css" name="css"/>
+    <asset url="${template}styles_flash.css" name="css_html5"/>
+    <asset url="${locale_folder}messages_${locale}.xml" name="locale"/>
+    <asset url="${epub_folder}css/css.css" name="epub-idGeneratedStyles"/>
+    <asset url="${epub_folder}script/customJavascript.js" name="custom_javascript"/>
+  </template>
+  <services>
+    <service id="pdfmerge" url="${manager_host}/services/rest/playerGateway/pdfmerge"/>
+    <service id="sendmail" url="${manager_host}/services/rest/playerGateway/sendmail"/>
+  </services>
+  <configs>
+    <viewer>
+      <mode name="desktop">
+        <zoom clicks="2" max_scale="2"/>
+        <page swipe="true" transition_time="0.2" max_width="auto" margin="0 0 0 0" max_height="auto"/>
+      </mode>
+      <mode name="default">
+        <popup filters="*" default_mode="fullscreen"/>
+      </mode>
+    </viewer>
+    <!-- <page_layout value="" /> -->
+    <page_layout_html value="best"/>
+    <deep_linking value="true"/>
+    <cookie gdpr="false" enabled="false"/>
+    <page_layout first_frame="1" value="best"/>
+    <seo value="true"/>
+  </configs>
+</root>

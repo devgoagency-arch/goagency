@@ -1,0 +1,39 @@
+{
+  "id" : 2107649,
+  "type" : 5,
+  "src" : "$media$2107649.mp4",
+  "icon" : "$media$2107649/cover.jpg",
+  "label" : "Ana%20Mari%CC%81a%20Vinasco%20ok-baja%20(1).mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2024-06-11 02:51:18",
+  "lastUpdateDate" : "2024-06-11 02:51:19",
+  "beginDate" : "2024-06-11 02:51:18",
+  "version" : 1,
+  "name" : "ana20maricc81a20vinasco20ok-baja20(1).mp4",
+  "parent" : 1766362,
+  "originalFile" : "2107649.mp4",
+  "originalFileSize" : 10529203,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2107649" : "p_2107649"
+  },
+  "resolutions" : {
+    "p_2107649" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1080,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 2515074,
+  "duration" : 33.134,
+  "resolution" : "1080x607",
+  "status" : "LIVE"
+}

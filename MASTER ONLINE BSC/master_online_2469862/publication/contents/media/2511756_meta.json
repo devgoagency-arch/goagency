@@ -1,0 +1,48 @@
+{
+  "id" : 2511756,
+  "type" : 4,
+  "src" : "$media$2511756.webp",
+  "icon" : "$media$2511756.webp",
+  "label" : "photo-2025-04-11-16-55-27205.jpg-copy_2.webp",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-09-19 19:58:18",
+  "lastUpdateDate" : "2025-09-19 19:58:19",
+  "beginDate" : "2025-09-19 19:58:18",
+  "version" : 1,
+  "name" : "photo-2025-04-11-16-55-27205.jpg-copy_2.webp",
+  "parent" : 2469861,
+  "originalFile" : "2511756.webp",
+  "originalFileSize" : 95344,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2511756" : "webp"
+  },
+  "resolutions" : {
+    "webp" : {
+      "supported" : [ "webp" ],
+      "sizes" : [ {
+        "width" : 1024,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 720,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      }, {
+        "width" : 360,
+        "height" : 0,
+        "box" : true,
+        "extension" : "webp",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "resolution" : "1280x960"
+}

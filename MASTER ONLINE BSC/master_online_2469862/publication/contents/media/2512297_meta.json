@@ -1,0 +1,39 @@
+{
+  "id" : 2512297,
+  "type" : 5,
+  "src" : "$media$2512297.mp4",
+  "icon" : "$media$2512297/cover.jpg",
+  "label" : "ShopNCare%20(1).mp4",
+  "descriptions" : { },
+  "titles" : { },
+  "creationDate" : "2025-09-24 21:59:04",
+  "lastUpdateDate" : "2025-09-24 21:59:06",
+  "beginDate" : "2025-09-24 21:59:04",
+  "version" : 1,
+  "name" : "shopncare20(1).mp4",
+  "parent" : 2469861,
+  "originalFile" : "2512297.mp4",
+  "originalFileSize" : 9044859,
+  "countryFlags" : [ ],
+  "associatedResolutions" : {
+    "2512297" : "p_2512297"
+  },
+  "resolutions" : {
+    "p_2512297" : {
+      "supported" : [ "jpg" ],
+      "sizes" : [ {
+        "width" : 1920,
+        "height" : 1080,
+        "box" : false,
+        "extension" : "jpg",
+        "ignoreUpscale" : true
+      } ]
+    }
+  },
+  "tags" : [ ],
+  "published" : true,
+  "bitrate" : 907980,
+  "duration" : 78.913,
+  "resolution" : "1080x607",
+  "status" : "LIVE"
+}
