@@ -22,7 +22,7 @@ src/gte/validate.ts      validación en servidor de cada envío
 src/gte/store.ts         almacenamiento: Supabase (producción) o archivo local .data/ (solo desarrollo)
 src/gte/stats.ts         indicadores del brief, datos simulados y exportación CSV
 src/gte/auth.ts          clave del tablero + cookie firmada (HMAC)
-src/pages/gte/[program]/index.astro       micrositio público (bienvenida, intro, encuesta, cierre)
+src/pages/gte/[program]/index.astro       micrositio público (bienvenida con video, encuesta, cierre)
 src/pages/gte/[program]/resultados.astro  tablero privado
 src/pages/api/gte/[program]/responses.ts  POST público de escritura (sin lectura pública)
 src/pages/api/gte/[program]/stats.ts      agregados (reales con sesión; ?demo=1 simulados)
@@ -82,29 +82,33 @@ del tablero está en `.env.development.local` (también ignorado).
 
 ## Video de bienvenida: storyboard y audio
 
-Es una secuencia animada en la propia página, en formato 9:16 y de 35 s. Tiene locución y música; el audio solo carga y suena
-cuando la persona abre el video (no hay reproducción automática), lleva botón para silenciar, subtítulos en pantalla siempre
-visibles (y `bienvenida.vtt`), y se puede omitir. La encuesta nunca depende de verlo. No simula testimonios ni muestra personas.
+Animación 9:16 de 33 s **dentro de la página**, justo debajo del logo de la campaña. El orden de la bienvenida es: logo → video →
+agradecimiento → botón «Responder encuesta» (y un botón fijo abajo mientras ese botón no se ve). El video muestra una portada con
+botón de reproducir: no hay reproducción automática y el audio solo carga al tocarlo. Tiene pausa, silencio, subtítulos (botón CC,
+activos por defecto, y `bienvenida.vtt`) y se pausa solo si la persona baja la pantalla. La encuesta nunca depende de verlo. No
+simula testimonios ni muestra personas.
 
-**Audio** (`public/gte/navidad-vmm-2026/audio/bienvenida.mp3`, 411 KB):
-- **Locución:** voz generada con IA (Gemini TTS, voz «Gacrux»). Locutora colombiana de unos 45 años con tono neutro,
-  corporativo y cercano. Lee el texto del brief en 30,6 s.
-- **Música:** instrumental generada con IA (Google Lyria 3.5). Navidad colombiana acústica con guitarra, tiple, piano y
-  campanitas. La música baja de volumen automáticamente bajo la voz y se desvanece al final.
+**Audio** (`public/gte/navidad-vmm-2026/audio/bienvenida.mp3`, 390 KB):
+- **Locución:** voz generada con IA (Gemini TTS, voz «Gacrux»). Locutora colombiana de unos 45 años, cercana y con energía.
+  Lee el texto del brief en 27,8 s.
+- **Música:** instrumental generada con IA (Google Lyria 3.5), vallenato navideño de ritmo alegre.
+  Se eligió por la región del Valle del Magdalena Medio. La música baja bajo la voz y su remate final suena justo después de la
+  última frase.
 - **Pistas separadas** para editar: `docs/gte/audio/` (mezcla, solo voz, solo música).
 - **Pendiente:** confirmar con GTE que acepta voz y música generadas por IA. La alternativa es una locutora real y música licenciada.
+  Para Putumayo convendría otra versión musical (andina-amazónica).
 
-| Tiempo | Visual actual (sin fotos) | Texto en pantalla | Locución |
-|---|---|---|---|
-| 0–8 s | Fondo azul, lockup de campaña, estrellas de ocho puntas | La magia de lo que construimos juntos | Esta Navidad nos encontramos… |
-| 8–10 s | Estrella y texto | Gracias por recibirnos | Gracias por recibirnos, |
-| 10–15 s | Íconos de las 6 actividades | Gracias por compartir sus talentos y su alegría | por compartir sus talentos… |
-| 15–21 s | Los cinco valores, uno a uno | Solidaridad · Respeto · Amistad · Amor por el territorio · Esperanza | Cada encuentro nos recuerda… |
-| 21–26,5 s | Estrellas y texto | Sigamos construyendo juntos | En nombre de Gran Tierra Energy… |
-| 26,5–35 s | Logo Gran Tierra Energy | Queremos conocer tu experiencia | Ahora queremos conocer tu experiencia… |
+| Tiempo | Visual | Locución |
+|---|---|---|
+| 0–7,4 s | Estrella dorada que gira, «Esta Navidad», píldoras compartir · celebrar · reconocer, trazo dorado en «como comunidad» | Esta Navidad nos encontramos… |
+| 7,4–13,4 s | «¡Gracias por recibirnos!» sobre trazo dorado; los 6 íconos de actividades entran uno a uno y rebotan | Gracias por recibirnos, por compartir sus talentos… |
+| 13,4–19 s | Los cinco valores del brief en píldoras de colores, uno a uno | Cada encuentro nos recuerda… |
+| 19–24,1 s | Logo Gran Tierra Energy grande y lockup de la campaña | En nombre de Gran Tierra Energy… |
+| 24,1–33,2 s | «Ahora queremos conocer tu experiencia», estallido de estrellas con el remate musical, flecha «Responde aquí abajo» y logo GTE | Ahora queremos conocer tu experiencia… |
 
-El botón «Responder encuesta» es un elemento web fuera del video. Con fotos o clips autorizados, se cambian los fondos de las
-escenas 2 a 5 o se reemplaza todo por un `<video>` MP4 H.264 + VTT reutilizando este audio.
+En todas las escenas: fondo azul con luz que respira, estrellas de ocho puntas que titilan, chispas que suben, esquinas botánicas
+de la invitación que se mecen y logo de GTE arriba (escenas 1 a 3). Con fotos o clips autorizados se pueden cambiar los fondos o
+reemplazar todo por un `<video>` MP4 H.264 + VTT reutilizando este audio.
 
 ## Checklist de lanzamiento
 
