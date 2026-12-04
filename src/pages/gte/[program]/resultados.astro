@@ -1,0 +1,1002 @@
+---
+// Tablero privado de resultados.
+// /gte/<programa>/resultados        → datos reales (exige contraseña)
+// /gte/<programa>/resultados?demo=1 → datos SIMULADOS, rotulados, para demostración
+import { adminConfigured, isAdmin } from "../../../gte/auth";
+import { AGE_BANDS, enabledLocalidades, getProgram } from "../../../gte/config";
+import { storeMode } from "../../../gte/store";
+
+const program = getProgram(Astro.params.program);
+if (!program) return new Response("No encontrado", { status: 404 });
+
+Astro.response.headers.set("X-Robots-Tag", "noindex, nofollow");
+Astro.response.headers.set("Cache-Control", "private, no-store");
+
+const demo = Astro.url.searchParams.get("demo") === "1";
+const authed = demo || isAdmin(Astro.cookies);
+const error = Astro.url.searchParams.get("error");
+const A = program.assetsBase;
+const selfPath = `/gte/${program.slug}/resultados`;
+const locs = enabledLocalidades(program);
+const municipios = [...new Set(locs.map((l) => l.municipio))].sort((a, b) => a.localeCompare(b, "es"));
+const mode = storeMode();
+---
+
+<!doctype html>
+<html lang="es-CO">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="robots" content="noindex, nofollow" />
+		<meta name="theme-color" content="#104C98" />
+		<title>{demo ? "DEMO · " : ""}Resultados · {program.name}</title>
+		<link
+			rel="icon"
+			href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23104C98'/%3E%3Crect x='8' y='16' width='4' height='8' rx='1' fill='%23FDBB30'/%3E%3Crect x='14' y='10' width='4' height='14' rx='1' fill='%23fff'/%3E%3Crect x='20' y='13' width='4' height='11' rx='1' fill='%23fff'/%3E%3C/svg%3E"
+		/>
+	</head>
+	<body>
+		<header class="top">
+			<div class="top-in">
+				<img src={`${A}/gte_en_mi_comunidad.png`} alt="Gran Tierra en Mi Comunidad" class="top-logo" width="700" height="260" />
+				<div class="top-text">
+					<p class="eyebrow">Plataforma de escucha comunitaria · Piloto</p>
+					<h1>Resultados — Modo Navidad 2026</h1>
+					<p class="sub">{program.region}</p>
+				</div>
+				{
+					authed && !demo && (
+						<form method="post" action="/api/gte/login?logout=1" class="logout">
+							<input type="hidden" name="next" value={selfPath} />
+							<button type="submit">Cerrar sesión</button>
+						</form>
+					)
+				}
+			</div>
+		</header>
+
+		{
+			demo && (
+				<div class="demo-banner" role="note">
+					<strong>Datos simulados – no corresponden a resultados reales.</strong> Vista de demostración para presentar la herramienta.
+					<a href={selfPath}>Ir al tablero real</a>
+				</div>
+			)
+		}
+
+		{
+			!authed ? (
+				<main class="login-wrap">
+					<form method="post" action="/api/gte/login" class="login card">
+						<h2>Acceso privado</h2>
+						<p>Este tablero muestra respuestas reales de la comunidad. Ingresa la clave que te compartió GO Agency.</p>
+						<input type="hidden" name="next" value={selfPath} />
+						<label for="pw">Clave de acceso</label>
+						<input id="pw" name="password" type="password" autocomplete="current-password" required autofocus />
+						{error === "1" && <p class="err" role="alert">La clave no es correcta.</p>}
+						{error === "espera" && <p class="err" role="alert">Demasiados intentos. Espera unos minutos.</p>}
+						{!adminConfigured() && <p class="err">Falta configurar GTE_ADMIN_PASSWORD en el servidor.</p>}
+						<button type="submit" class="btn">Entrar</button>
+						<a class="demo-link" href={`${selfPath}?demo=1`}>Ver la versión de demostración (datos simulados)</a>
+					</form>
+				</main>
+			) : (
+				<main class="dash" id="dash" data-slug={program.slug} data-demo={demo ? "1" : "0"}>
+					<section class="filters card" aria-label="Filtros">
+						<div class="f">
+							<label for="f-municipio">Municipio</label>
+							<select id="f-municipio" name="municipio">
+								<option value="">Todos</option>
+								{municipios.map((m) => <option value={m}>{m}</option>)}
+							</select>
+						</div>
+						<div class="f">
+							<label for="f-community">Comunidad / jornada</label>
+							<select id="f-community" name="community">
+								<option value="">Todas</option>
+								{locs.map((l) => (
+									<option value={l.id} data-municipio={l.municipio}>
+										{l.comunidad} ({l.municipio})
+									</option>
+								))}
+								<option value="otra">Otra comunidad</option>
+							</select>
+						</div>
+						<div class="f">
+							<label for="f-age">Rango de edad</label>
+							<select id="f-age" name="age">
+								<option value="">Todos</option>
+								{AGE_BANDS.map((a) => <option value={a.value}>{a.label}</option>)}
+							</select>
+						</div>
+						<div class="f">
+							<label for="f-program">Programa</label>
+							<select id="f-program" disabled>
+								<option>{program.name}</option>
+							</select>
+						</div>
+						<div class="f actions">
+							<span class="live" id="live" aria-live="polite"></span>
+							<div class="export">
+								<a class="btn small" id="exp-agg" href="#">Descargar agregados (CSV)</a>
+								<a class="btn small line" id="exp-rows" href="#">Respuestas sin nombres (CSV)</a>
+							</div>
+						</div>
+					</section>
+
+					<p class="state" id="state" role="status">Cargando resultados…</p>
+
+					<div id="content" hidden>
+						<section class="kpis" id="kpis" aria-label="Indicadores principales"></section>
+						<p class="period" id="period"></p>
+
+						<div class="grid">
+							<section class="card chart" id="c-sat"></section>
+							<section class="card chart" id="c-act"></section>
+							<section class="card chart" id="c-clo"></section>
+							<section class="card chart" id="c-ch"></section>
+							<section class="card chart" id="c-age"></section>
+							<section class="card chart" id="c-recall"></section>
+							<section class="card chart wide" id="c-time"></section>
+							<section class="card chart wide" id="c-comm"></section>
+							<section class="card chart wide" id="c-comments"></section>
+						</div>
+
+						<section class="notes card">
+							<h2>Cómo leer estos resultados</h2>
+							<ul>
+								<li>El piloto mide la opinión de quienes respondieron; puede haber autoselección. No es una muestra estadísticamente representativa.</li>
+								<li><strong>Satisfacción</strong> = (Buena + Excelente) ÷ respuestas válidas a la pregunta × 100. Meta de referencia {program.satisfactionTarget}% (pendiente de confirmación con GTE).</li>
+								<li><strong>Actividades</strong>: selección múltiple; los porcentajes no suman 100%.</li>
+								<li><strong>Cercanía</strong> es percepción declarada, no impacto causal. El denominador incluye «No sé», que se muestra aparte.</li>
+								<li><strong>Canales</strong>: conocimiento autodeclarado, no verificado.</li>
+								<li><strong>Recordación</strong>: la clasificación por mensaje requiere revisión humana con rúbrica. El video de bienvenida muestra los valores, así que puede influir.</li>
+								<li><strong>Cobertura</strong> = comunidades con al menos una encuesta ÷ comunidades habilitadas. No es participación de convocados.</li>
+								<li>Los grupos con menos de {program.minCellSize} respuestas no se desglosan, para proteger la identidad de las personas.</li>
+							</ul>
+						</section>
+					</div>
+				</main>
+			)
+		}
+
+		<footer class="foot">
+			Piloto desarrollado por GO Agency · Propuesta sujeta a aprobación de Gran Tierra Energy{
+				!demo && authed && mode !== "supabase" && <span class="warn"> · Almacenamiento: {mode === "local" ? "archivo local de desarrollo" : "sin configurar"}</span>
+			}
+		</footer>
+
+		<div class="tip" id="tip" role="tooltip" hidden></div>
+
+		<script>
+			const dash = document.getElementById("dash");
+			if (dash) init(dash);
+
+			function init(dash: HTMLElement) {
+				const slug = dash.dataset.slug!;
+				const demo = dash.dataset.demo === "1";
+				const $ = (id: string) => document.getElementById(id)!;
+				const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+				const fmtPct = (v: number | null) => (v === null ? "—" : `${v.toLocaleString("es-CO", { maximumFractionDigits: 1 })}%`);
+				const sels = ["f-municipio", "f-community", "f-age"].map((id) => $(id) as HTMLSelectElement);
+
+				// Filtros en la URL (para compartir una vista concreta)
+				const usp = new URLSearchParams(location.search);
+				sels.forEach((s) => (s.value = usp.get(s.name) ?? ""));
+
+				function query() {
+					const q = new URLSearchParams();
+					if (demo) q.set("demo", "1");
+					sels.forEach((s) => s.value && q.set(s.name, s.value));
+					return q;
+				}
+
+				function syncCommunityOptions() {
+					const m = sels[0].value;
+					[...sels[1].options].forEach((o) => {
+						if (!o.value || o.value === "otra") return;
+						o.hidden = !!m && o.dataset.municipio !== m;
+					});
+					if (sels[1].selectedOptions[0]?.hidden) sels[1].value = "";
+				}
+
+				sels.forEach((s) =>
+					s.addEventListener("change", () => {
+						if (s === sels[0]) syncCommunityOptions();
+						const q = query();
+						history.replaceState(null, "", `${location.pathname}?${q}`);
+						load();
+					}),
+				);
+				syncCommunityOptions();
+
+				/* ---------- Gráficas (barras horizontales, una serie, etiqueta directa) ---------- */
+				type Item = { label: string; count: number; pct: number | null; icon?: string | null };
+				function bars(items: Item[], denom: number, opts: { highlight?: (i: Item) => boolean } = {}) {
+					const max = Math.max(1, ...items.map((i) => i.count));
+					return `<div class="bars">${items
+						.map(
+							(i) => `<div class="bar-row" data-tip="${esc(i.label)}: ${i.count} de ${denom} (${fmtPct(i.pct)})">
+								<span class="bar-label">${i.icon ? `<img src="${i.icon}" alt="" width="22" height="22">` : ""}${esc(i.label)}</span>
+								<span class="bar-track"><span class="bar ${opts.highlight?.(i) ? "hl" : ""}" style="width:${(i.count / max) * 100}%"></span></span>
+								<span class="bar-val">${fmtPct(i.pct)} <small>${i.count}</small></span>
+							</div>`,
+						)
+						.join("")}</div>`;
+				}
+				const head = (title: string, n: number | string, note = "") =>
+					`<header class="c-head"><h2>${title}</h2><span class="n">n = ${n}</span></header>${note ? `<p class="c-note">${note}</p>` : ""}`;
+
+				function kpi(label: string, value: string, sub: string, extra = "") {
+					return `<div class="kpi card"><p class="k-label">${label}</p><p class="k-value">${value}</p><p class="k-sub">${sub}</p>${extra}</div>`;
+				}
+
+				function render(s: any) {
+					$("state").hidden = true;
+					$("content").hidden = false;
+
+					if (s.n === 0) {
+						$("kpis").innerHTML = kpi("Encuestas válidas", "0", "Aún no hay respuestas con estos filtros");
+						$("period").textContent = "";
+						document.querySelectorAll<HTMLElement>(".grid .chart").forEach((c) => (c.innerHTML = ""));
+						$("c-comm").innerHTML = communityTable(s);
+						return;
+					}
+
+					const target = s.satisfaction.target;
+					const satPct = s.satisfaction.pct;
+					$("kpis").innerHTML = [
+						kpi("Encuestas válidas", s.n.toLocaleString("es-CO"), "Envíos completos de personas adultas"),
+						kpi("Cobertura territorial", `${s.coverage.withResponses} / ${s.coverage.enabled}`, "Comunidades habilitadas con al menos una encuesta"),
+						kpi(
+							"Satisfacción",
+							s.suppressed ? "—" : fmtPct(satPct),
+							s.suppressed ? `Grupo menor a ${s.minCellSize}` : `Buena + Excelente · n = ${s.satisfaction.answered}`,
+							s.suppressed || satPct === null
+								? ""
+								: `<div class="meter" data-tip="Meta de referencia ${target}% (pendiente de confirmación)"><span style="width:${Math.min(satPct, 100)}%"></span><i style="left:${target}%"></i></div><p class="k-target">Meta de referencia ${target}%</p>`,
+						),
+						kpi("Mayor cercanía", s.suppressed ? "—" : fmtPct(s.closeness.pct), s.suppressed ? "" : `Mucho + un poco más cercana · n = ${s.closeness.answered}`),
+						kpi("Conoce cómo comunicarse", s.suppressed ? "—" : fmtPct(s.channel.pct), s.suppressed ? "" : `Autodeclarado · n = ${s.channel.answered}`),
+					].join("");
+
+					const d = (iso: string) => new Date(iso).toLocaleString("es-CO", { timeZone: "America/Bogota", dateStyle: "medium", timeStyle: "short" });
+					$("period").textContent = s.period ? `Periodo de respuestas: ${d(s.period.from)} — ${d(s.period.to)} (hora de Colombia)` : "";
+
+					if (s.suppressed) {
+						const msg = `<p class="suppressed">Este filtro deja ${s.n} respuesta(s), menos de ${s.minCellSize}. No mostramos el desglose para proteger la identidad de las personas.</p>`;
+						["c-sat", "c-act", "c-clo", "c-ch", "c-age", "c-recall", "c-time", "c-comments"].forEach((id) => ($(id).innerHTML = ""));
+						$("c-sat").innerHTML = msg;
+						$("c-comm").innerHTML = communityTable(s);
+						return;
+					}
+
+					$("c-sat").innerHTML =
+						head("¿Cómo calificarías la jornada?", s.satisfaction.answered) +
+						bars(
+							[...s.satisfaction.items].reverse().map((i: any) => ({ ...i, label: `${i.value} · ${i.label}` })),
+							s.satisfaction.answered,
+							{ highlight: (i: any) => Number(i.label[0]) >= 4 },
+						) +
+						`<p class="legend"><span class="sw hl"></span> Cuenta para satisfacción (Buena + Excelente) <span class="sw"></span> Resto</p>`;
+					$("c-act").innerHTML =
+						head("Actividades que más disfrutaron", s.activities.answered, "Selección múltiple: los porcentajes no suman 100%.") +
+						bars([...s.activities.items].sort((a: any, b: any) => b.count - a.count), s.activities.answered);
+					$("c-clo").innerHTML =
+						head("Relación de Gran Tierra con la comunidad", s.closeness.answered, `Percepción declarada. «No sé»: ${s.closeness.noSe}.`) +
+						bars(s.closeness.items, s.closeness.answered, { highlight: (i: any) => i.value === "mucho_mas" || i.value === "poco_mas" });
+					$("c-ch").innerHTML = head("¿Sabe cómo comunicarse con Gran Tierra?", s.channel.answered, "Conocimiento autodeclarado, no verificado.") + bars(s.channel.items, s.channel.answered);
+					$("c-age").innerHTML = head("Rango de edad", s.age.answered) + bars(s.age.items, s.age.answered);
+
+					const r = s.recall;
+					$("c-recall").innerHTML =
+						head("Recordación del mensaje", s.n, "Pregunta abierta. La clasificación por mensaje requiere revisión humana con rúbrica.") +
+						bars(
+							[
+								{ label: "Escribió un mensaje", count: r.withText, pct: Math.round((r.withText / s.n) * 1000) / 10 },
+								{ label: "No recuerdo", count: r.none, pct: Math.round((r.none / s.n) * 1000) / 10 },
+								{ label: "Sin respuesta", count: r.noAnswer, pct: Math.round((r.noAnswer / s.n) * 1000) / 10 },
+							],
+							s.n,
+						) +
+						`<p class="c-note">${r.sawIntro} de ${s.n} personas abrieron el video de bienvenida, que muestra los valores: la recordación puede estar influida.</p>`;
+
+					// Línea de tiempo por día
+					const tmax = Math.max(1, ...s.timeline.map((t: any) => t.count));
+					$("c-time").innerHTML =
+						head("Respuestas por día", s.n) +
+						`<div class="cols" style="--cols:${s.timeline.length}">${s.timeline
+							.map((t: any) => {
+								const dd = new Date(`${t.day}T12:00:00-05:00`).toLocaleDateString("es-CO", { day: "numeric", month: "short" });
+								return `<div class="col" data-tip="${dd}: ${t.count} respuestas"><span class="col-v">${t.count}</span><span class="col-bar" style="height:${(t.count / tmax) * 100}%"></span><span class="col-l">${dd}</span></div>`;
+							})
+							.join("")}</div>`;
+
+					$("c-comm").innerHTML = communityTable(s);
+
+					$("c-comments").innerHTML =
+						head("Comentarios abiertos recientes", s.comments.length, "Para revisión humana antes de compartir. Se muestran sin comunidad ni edad.") +
+						(s.comments.length
+							? `<ul class="comments">${s.comments
+									.map(
+										(c: any) =>
+											`<li>${c.recall ? `<p><span class="tag">Recuerda</span>${esc(c.recall)}</p>` : ""}${c.suggestion ? `<p><span class="tag sug">Sugiere</span>${esc(c.suggestion)}</p>` : ""}</li>`,
+									)
+									.join("")}</ul>`
+							: `<p class="c-note">Aún no hay comentarios para mostrar.</p>`);
+				}
+
+				function communityTable(s: any) {
+					const rows = [...s.byCommunity].sort((a: any, b: any) => b.n - a.n || a.comunidad.localeCompare(b.comunidad, "es"));
+					const max = Math.max(1, ...rows.map((r: any) => r.n));
+					return (
+						head("Resultados por comunidad", s.n, `Cobertura: ${s.coverage.withResponses} de ${s.coverage.enabled} comunidades habilitadas. Los Tendidos no está habilitada hasta confirmar fecha.`) +
+						`<div class="table-wrap"><table><thead><tr><th scope="col">Comunidad</th><th scope="col">Municipio</th><th scope="col">Fecha prog.</th><th scope="col" class="num">Encuestas</th><th scope="col" class="num">Satisfacción</th></tr></thead><tbody>${rows
+							.map(
+								(r: any) =>
+									`<tr><th scope="row">${esc(r.comunidad)}</th><td>${esc(r.municipio)}</td><td>${r.fecha ? new Date(r.fecha + "T12:00:00-05:00").toLocaleDateString("es-CO", { day: "numeric", month: "short" }) : "—"}</td>
+									<td class="num"><span class="mini"><span style="width:${(r.n / max) * 100}%"></span></span>${r.n}</td>
+									<td class="num">${r.n === 0 ? `<span class="dim">Sin respuestas</span>` : r.hidden ? `<span class="dim" title="Menos de ${s.minCellSize} respuestas">Oculto (n&lt;${s.minCellSize})</span>` : fmtPct(r.satisfactionPct)}</td></tr>`,
+							)
+							.join("")}</tbody></table></div>`
+					);
+				}
+
+				/* ---------- Carga y actualización en vivo ---------- */
+				let lastAt = 0;
+				async function load() {
+					const q = query();
+					($("exp-agg") as HTMLAnchorElement).href = `/api/gte/${slug}/export?type=aggregate&${q}`;
+					($("exp-rows") as HTMLAnchorElement).href = `/api/gte/${slug}/export?type=responses&${q}`;
+					try {
+						const res = await fetch(`/api/gte/${slug}/stats?${q}`, { cache: "no-store" });
+						if (res.status === 401) return location.reload();
+						if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || `Error ${res.status}`);
+						const s = await res.json();
+						render(s);
+						($("exp-rows") as HTMLElement).classList.toggle("off", s.suppressed);
+						lastAt = Date.now();
+						updateLive();
+					} catch (e: any) {
+						$("state").hidden = false;
+						$("state").textContent = `No se pudieron cargar los resultados: ${e.message}. Reintentaremos en unos segundos.`;
+					}
+				}
+				function updateLive() {
+					if (!lastAt) return;
+					const sec = Math.round((Date.now() - lastAt) / 1000);
+					$("live").innerHTML = demo
+						? `<span class="dot off"></span>Datos simulados`
+						: `<span class="dot"></span>En vivo · actualizado ${sec < 10 ? "ahora" : `hace ${sec} s`}`;
+				}
+				load();
+				if (!demo) {
+					setInterval(() => document.visibilityState === "visible" && load(), 30_000);
+					document.addEventListener("visibilitychange", () => document.visibilityState === "visible" && load());
+				}
+				setInterval(updateLive, 5000);
+
+				/* ---------- Tooltip ---------- */
+				const tip = $("tip");
+				document.addEventListener("pointerover", (e) => {
+					const t = (e.target as HTMLElement).closest<HTMLElement>("[data-tip]");
+					if (!t) return (tip.hidden = true);
+					tip.textContent = t.dataset.tip!;
+					tip.hidden = false;
+				});
+				document.addEventListener("pointermove", (e) => {
+					if (tip.hidden) return;
+					const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8);
+					tip.style.transform = `translate(${x}px, ${e.clientY + 16}px)`;
+				});
+			}
+		</script>
+
+		<style is:global>
+			:root {
+				--gte-blue: #104c98;
+				--gte-blue-deep: #0c3f82;
+				--gte-green: #008542;
+				--gte-charcoal: #404040;
+				--gte-gray: #8b8d8e;
+				--event-gold: #fdbb30;
+				--event-pale-blue: #e7f4fa;
+				--bar-rest: #9db8dc;
+				--ink: #1f2a37;
+				--ink-2: #5a6472;
+				--line: #e3e9f1;
+			}
+			* {
+				box-sizing: border-box;
+			}
+			body {
+				margin: 0;
+				font: 15px/1.45 Arial, "Helvetica Neue", Helvetica, sans-serif;
+				color: var(--ink);
+				background: #f3f6fa;
+				-webkit-font-smoothing: antialiased;
+			}
+			[hidden] {
+				display: none !important;
+			}
+			h1,
+			h2 {
+				margin: 0;
+			}
+			.card {
+				background: #fff;
+				border-radius: 16px;
+				box-shadow: 0 1px 2px rgba(16, 76, 152, 0.06), 0 6px 22px rgba(16, 76, 152, 0.06);
+			}
+			.top {
+				background: var(--gte-blue);
+				color: #fff;
+			}
+			.top-in {
+				max-width: 1240px;
+				margin: 0 auto;
+				padding: 18px 20px;
+				display: flex;
+				align-items: center;
+				gap: 20px;
+				flex-wrap: wrap;
+			}
+			.top-logo {
+				width: 150px;
+				height: auto;
+			}
+			.top-text {
+				flex: 1;
+				min-width: 220px;
+			}
+			.eyebrow {
+				margin: 0;
+				color: var(--event-gold);
+				font-size: 12px;
+				font-weight: 700;
+				letter-spacing: 0.1em;
+				text-transform: uppercase;
+			}
+			.top h1 {
+				font-size: clamp(20px, 3vw, 26px);
+				margin: 2px 0;
+			}
+			.sub {
+				margin: 0;
+				opacity: 0.85;
+			}
+			.logout button {
+				background: transparent;
+				border: 1.5px solid rgba(255, 255, 255, 0.5);
+				color: #fff;
+				border-radius: 999px;
+				padding: 9px 16px;
+				font: inherit;
+				font-weight: 700;
+				cursor: pointer;
+				min-height: 44px;
+			}
+			.demo-banner {
+				background: #84344e;
+				color: #fff;
+				text-align: center;
+				padding: 12px 20px;
+				font-size: 15px;
+			}
+			.demo-banner a {
+				color: var(--event-gold);
+				margin-left: 10px;
+				font-weight: 700;
+			}
+			.btn {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				min-height: 46px;
+				padding: 10px 20px;
+				border-radius: 999px;
+				background: var(--gte-blue);
+				color: #fff;
+				border: 2px solid var(--gte-blue);
+				font: inherit;
+				font-weight: 700;
+				text-decoration: none;
+				cursor: pointer;
+			}
+			.btn:hover {
+				background: var(--gte-blue-deep);
+			}
+			.btn.small {
+				min-height: 40px;
+				padding: 8px 14px;
+				font-size: 14px;
+			}
+			.btn.line {
+				background: #fff;
+				color: var(--gte-blue);
+			}
+			.btn.off {
+				opacity: 0.4;
+				pointer-events: none;
+			}
+			:focus-visible {
+				outline: 3px solid var(--gte-blue);
+				outline-offset: 2px;
+			}
+
+			/* Login */
+			.login-wrap {
+				display: grid;
+				place-items: center;
+				padding: 60px 16px;
+			}
+			.login {
+				width: min(420px, 100%);
+				padding: 32px 28px;
+				display: grid;
+				gap: 10px;
+			}
+			.login h2 {
+				color: var(--gte-blue);
+				font-size: 24px;
+			}
+			.login p {
+				margin: 0 0 6px;
+				color: var(--ink-2);
+			}
+			.login label {
+				font-weight: 700;
+			}
+			.login input {
+				font: inherit;
+				font-size: 16px;
+				padding: 12px 14px;
+				border: 2px solid #d9e1ec;
+				border-radius: 12px;
+			}
+			.login input:focus {
+				outline: none;
+				border-color: var(--gte-blue);
+			}
+			.err {
+				color: #a1262b !important;
+				font-weight: 700;
+			}
+			.demo-link {
+				text-align: center;
+				color: var(--gte-blue);
+				margin-top: 8px;
+				font-size: 14px;
+			}
+
+			/* Tablero */
+			.dash {
+				max-width: 1240px;
+				margin: 0 auto;
+				padding: 20px 16px 40px;
+			}
+			.filters {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 14px 18px;
+				padding: 16px 18px;
+				align-items: flex-end;
+			}
+			.f {
+				display: grid;
+				gap: 5px;
+				min-width: 160px;
+				flex: 1;
+			}
+			.f label {
+				font-size: 12px;
+				font-weight: 700;
+				text-transform: uppercase;
+				letter-spacing: 0.06em;
+				color: var(--ink-2);
+			}
+			.f select {
+				font: inherit;
+				padding: 10px 12px;
+				border: 1.5px solid #d4dce8;
+				border-radius: 10px;
+				background: #fff;
+				min-height: 44px;
+				color: var(--ink);
+			}
+			.f select:disabled {
+				background: #f3f6fa;
+				color: var(--ink-2);
+			}
+			.f.actions {
+				flex: 2 1 380px;
+				display: flex;
+				flex-direction: column;
+				align-items: flex-end;
+				gap: 8px;
+			}
+			.export {
+				display: flex;
+				gap: 8px;
+				flex-wrap: wrap;
+				justify-content: flex-end;
+			}
+			.live {
+				font-size: 13px;
+				color: var(--ink-2);
+				display: flex;
+				align-items: center;
+				gap: 7px;
+				min-height: 18px;
+			}
+			.live .dot {
+				width: 8px;
+				height: 8px;
+				border-radius: 50%;
+				background: var(--gte-green);
+				box-shadow: 0 0 0 3px rgba(0, 133, 66, 0.18);
+			}
+			.live .dot.off {
+				background: #84344e;
+				box-shadow: none;
+			}
+			.state {
+				padding: 30px;
+				text-align: center;
+				color: var(--ink-2);
+			}
+			.kpis {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+				gap: 14px;
+				margin-top: 18px;
+			}
+			.kpi {
+				padding: 18px 18px 16px;
+			}
+			.k-label {
+				margin: 0;
+				font-size: 13px;
+				font-weight: 700;
+				color: var(--ink-2);
+			}
+			.k-value {
+				margin: 6px 0 2px;
+				font-size: 34px;
+				font-weight: 700;
+				color: var(--gte-blue);
+				font-variant-numeric: tabular-nums;
+				line-height: 1.1;
+			}
+			.k-sub {
+				margin: 0;
+				font-size: 13px;
+				color: var(--ink-2);
+			}
+			.k-target {
+				margin: 4px 0 0;
+				font-size: 12px;
+				color: var(--ink-2);
+			}
+			.meter {
+				position: relative;
+				height: 8px;
+				border-radius: 8px;
+				background: #e6edf6;
+				margin-top: 10px;
+			}
+			.meter span {
+				display: block;
+				height: 100%;
+				border-radius: 8px;
+				background: var(--gte-blue);
+			}
+			.meter i {
+				position: absolute;
+				top: -4px;
+				width: 2px;
+				height: 16px;
+				background: var(--ink);
+				border-radius: 2px;
+			}
+			.period {
+				color: var(--ink-2);
+				font-size: 13px;
+				margin: 10px 2px 0;
+			}
+			.grid {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+				gap: 14px;
+				margin-top: 14px;
+			}
+			.chart {
+				padding: 18px 20px 20px;
+			}
+			.chart:empty {
+				display: none;
+			}
+			.wide {
+				grid-column: 1 / -1;
+			}
+			.c-head {
+				display: flex;
+				justify-content: space-between;
+				align-items: baseline;
+				gap: 10px;
+			}
+			.c-head h2 {
+				font-size: 16.5px;
+				color: var(--gte-blue);
+			}
+			.n {
+				font-size: 12.5px;
+				color: var(--ink-2);
+				white-space: nowrap;
+				font-variant-numeric: tabular-nums;
+			}
+			.c-note {
+				margin: 4px 0 0;
+				font-size: 13px;
+				color: var(--ink-2);
+			}
+			.bars {
+				display: grid;
+				gap: 4px;
+				margin-top: 14px;
+			}
+			.bar-row {
+				display: grid;
+				grid-template-columns: minmax(110px, 42%) 1fr auto;
+				align-items: center;
+				gap: 10px;
+				padding: 5px 0;
+				border-radius: 6px;
+			}
+			.bar-row:hover {
+				background: #f5f8fc;
+			}
+			.bar-label {
+				display: flex;
+				align-items: center;
+				gap: 8px;
+				font-size: 14px;
+				color: var(--ink);
+			}
+			.bar-track {
+				height: 14px;
+			}
+			.bar {
+				display: block;
+				height: 100%;
+				min-width: 2px;
+				background: var(--gte-blue);
+				border-radius: 0 4px 4px 0;
+			}
+			#c-sat .bar:not(.hl),
+			#c-clo .bar:not(.hl) {
+				background: var(--bar-rest);
+			}
+			.bar-val {
+				font-size: 14px;
+				font-weight: 700;
+				font-variant-numeric: tabular-nums;
+				min-width: 76px;
+				text-align: right;
+			}
+			.bar-val small {
+				font-weight: 400;
+				color: var(--ink-2);
+				margin-left: 4px;
+			}
+			.legend {
+				display: flex;
+				align-items: center;
+				gap: 8px;
+				flex-wrap: wrap;
+				font-size: 12.5px;
+				color: var(--ink-2);
+				margin: 12px 0 0;
+			}
+			.sw {
+				width: 12px;
+				height: 12px;
+				border-radius: 3px;
+				background: var(--bar-rest);
+				display: inline-block;
+			}
+			.sw.hl {
+				background: var(--gte-blue);
+			}
+			.sw + .sw,
+			.legend .sw:nth-of-type(2) {
+				margin-left: 10px;
+			}
+			.cols {
+				display: grid;
+				grid-template-columns: repeat(var(--cols), minmax(28px, 1fr));
+				gap: 6px;
+				height: 200px;
+				margin-top: 16px;
+				align-items: end;
+				overflow-x: auto;
+			}
+			.col {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: flex-end;
+				height: 100%;
+				gap: 4px;
+			}
+			.col-bar {
+				width: min(36px, 80%);
+				background: var(--gte-blue);
+				border-radius: 4px 4px 0 0;
+				min-height: 2px;
+			}
+			.col-v {
+				font-size: 12px;
+				font-weight: 700;
+			}
+			.col-l {
+				font-size: 11.5px;
+				color: var(--ink-2);
+				white-space: nowrap;
+				border-top: 1px solid var(--line);
+				padding-top: 4px;
+				width: 100%;
+				text-align: center;
+			}
+			.table-wrap {
+				overflow-x: auto;
+				margin-top: 12px;
+			}
+			table {
+				width: 100%;
+				border-collapse: collapse;
+				font-size: 14px;
+			}
+			th,
+			td {
+				text-align: left;
+				padding: 10px 10px;
+				border-bottom: 1px solid var(--line);
+				white-space: nowrap;
+			}
+			thead th {
+				font-size: 12px;
+				text-transform: uppercase;
+				letter-spacing: 0.05em;
+				color: var(--ink-2);
+			}
+			tbody th {
+				font-weight: 700;
+			}
+			.num {
+				text-align: right;
+				font-variant-numeric: tabular-nums;
+			}
+			.mini {
+				display: inline-block;
+				width: 80px;
+				height: 8px;
+				background: #eef2f8;
+				border-radius: 4px;
+				margin-right: 10px;
+				vertical-align: middle;
+			}
+			.mini span {
+				display: block;
+				height: 100%;
+				background: var(--gte-blue);
+				border-radius: 4px;
+			}
+			.dim {
+				color: var(--gte-gray);
+				font-weight: 400;
+			}
+			.comments {
+				list-style: none;
+				padding: 0;
+				margin: 12px 0 0;
+				display: grid;
+				grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+				gap: 10px;
+			}
+			.comments li {
+				background: #f6f9fc;
+				border-radius: 12px;
+				padding: 12px 14px;
+			}
+			.comments p {
+				margin: 0;
+				font-size: 14px;
+			}
+			.comments p + p {
+				margin-top: 8px;
+			}
+			.tag {
+				display: inline-block;
+				font-size: 11px;
+				font-weight: 700;
+				text-transform: uppercase;
+				letter-spacing: 0.05em;
+				background: var(--event-pale-blue);
+				color: var(--gte-blue);
+				border-radius: 6px;
+				padding: 2px 7px;
+				margin-right: 8px;
+			}
+			.tag.sug {
+				background: #e3f3ea;
+				color: #00612f;
+			}
+			.suppressed {
+				margin: 0;
+				color: var(--ink-2);
+			}
+			.notes {
+				margin-top: 14px;
+				padding: 18px 22px;
+			}
+			.notes h2 {
+				font-size: 16px;
+				color: var(--gte-blue);
+			}
+			.notes ul {
+				margin: 10px 0 0;
+				padding-left: 18px;
+				color: var(--ink-2);
+				font-size: 14px;
+				display: grid;
+				gap: 6px;
+			}
+			.foot {
+				text-align: center;
+				color: var(--ink-2);
+				font-size: 12.5px;
+				padding: 10px 16px 30px;
+			}
+			.foot .warn {
+				color: #a15c00;
+				font-weight: 700;
+			}
+			.tip {
+				position: fixed;
+				left: 0;
+				top: 0;
+				z-index: 30;
+				pointer-events: none;
+				background: #142033;
+				color: #fff;
+				font-size: 13px;
+				padding: 7px 10px;
+				border-radius: 8px;
+				max-width: 280px;
+				box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+			}
+			@media (max-width: 520px) {
+				.grid {
+					grid-template-columns: 1fr;
+				}
+				.bar-row {
+					grid-template-columns: 1fr auto;
+				}
+				.bar-track {
+					grid-column: 1 / -1;
+					grid-row: 2;
+				}
+				.f.actions {
+					align-items: stretch;
+				}
+				.export {
+					justify-content: stretch;
+				}
+				.export .btn {
+					flex: 1;
+				}
+			}
+		</style>
+	</body>
+</html>

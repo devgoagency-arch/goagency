@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <circle cx="256" cy="256" r="226" fill="#E7F4FA"/>
+
+  <!-- Estrella -->
+  <path d="M256 72
+           L269 104 L304 108
+           L278 131 L286 165
+           L256 148 L226 165
+           L234 131 L208 108
+           L243 104 Z"
+        fill="#FDBB30"/>
+
+  <!-- Niño izquierda -->
+  <g fill="none" stroke="#0054A6" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="176" cy="220" r="72"/>
+    <path d="M112 205
+             Q130 164 176 153
+             Q221 164 240 205
+             Q208 197 176 170
+             Q144 197 112 205Z"/>
+    <path d="M154 291 V326"/>
+    <path d="M198 291 V326"/>
+    <path d="M108 405
+             Q114 343 154 326
+             Q176 345 198 326
+             Q238 343 244 405"/>
+    <path d="M238 350 Q251 359 258 376"/>
+  </g>
+
+  <!-- Niña derecha -->
+  <g fill="none" stroke="#008A4B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="336" cy="220" r="72"/>
+    <path d="M272 205
+             Q290 164 336 153
+             Q381 164 400 205
+             Q368 197 336 170
+             Q304 197 272 205Z"/>
+    <path d="M400 174
+             Q430 160 444 183
+             Q454 201 437 216
+             Q422 228 405 216"/>
+    <path d="M314 291 V326"/>
+    <path d="M358 291 V326"/>
+    <path d="M268 405
+             Q274 343 314 326
+             Q336 345 358 326
+             Q398 343 404 405"/>
+    <path d="M274 350 Q261 359 254 376"/>
+  </g>
+
+  <!-- Unión -->
+  <path d="M244 376 Q256 366 268 376"
+        fill="none" stroke="#0054A6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M244 376 Q256 387 268 376"
+        fill="none" stroke="#008A4B" stroke-width="10" stroke-linecap="round"/>
+</svg>

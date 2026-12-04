@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<circle cx="256" cy="256" r="226" fill="#E7F4FA"/>
+<g transform="rotate(-8 256 256)">
+<rect x="145" y="112" width="222" height="285" rx="22" fill="#0054A6" stroke="#003B80" stroke-width="10"/>
+<rect x="165" y="134" width="182" height="55" rx="8" fill="#FFFFFF"/>
+<text x="256" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#003B80">BINGO</text>
+<g fill="#FFFFFF">
+<rect x="170" y="207" width="42" height="42" rx="5"/><rect x="228" y="207" width="42" height="42" rx="5"/><rect x="286" y="207" width="42" height="42" rx="5"/>
+<rect x="170" y="265" width="42" height="42" rx="5"/><rect x="228" y="265" width="42" height="42" rx="5"/><rect x="286" y="265" width="42" height="42" rx="5"/>
+<rect x="170" y="323" width="42" height="42" rx="5"/><rect x="228" y="323" width="42" height="42" rx="5"/><rect x="286" y="323" width="42" height="42" rx="5"/>
+</g>
+<rect x="228" y="265" width="42" height="42" rx="5" fill="#008A4B"/>
+<rect x="286" y="207" width="42" height="42" rx="5" fill="#FDBB30"/>
+</g>
+</svg>

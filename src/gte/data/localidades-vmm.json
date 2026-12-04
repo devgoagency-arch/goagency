@@ -1,0 +1,182 @@
+[
+  {
+    "id": "vmm-01",
+    "municipio": "Rionegro",
+    "comunidad": "Válvula",
+    "fecha": "2026-11-14",
+    "lugar": "Salón Comunal",
+    "estado_programacion": "programada",
+    "campo": "La Paloma",
+    "proyecto": "Colón-Juglar"
+  },
+  {
+    "id": "vmm-02",
+    "municipio": "Rionegro",
+    "comunidad": "San José de los Chorros",
+    "fecha": "2026-11-15",
+    "lugar": "Cancha",
+    "estado_programacion": "programada",
+    "campo": "La Paloma",
+    "proyecto": "Colón-Juglar"
+  },
+  {
+    "id": "vmm-03",
+    "municipio": "Rionegro",
+    "comunidad": "Papayal",
+    "fecha": "2026-11-16",
+    "lugar": "Salón Comunal",
+    "estado_programacion": "programada",
+    "campo": "La Paloma",
+    "proyecto": "Colón-Juglar"
+  },
+  {
+    "id": "vmm-04",
+    "municipio": "Rionegro",
+    "comunidad": "San Rafael",
+    "fecha": "2026-11-21",
+    "lugar": "Polideportivo",
+    "estado_programacion": "programada",
+    "campo": "La Paloma",
+    "proyecto": "Colón-Juglar"
+  },
+  {
+    "id": "vmm-05",
+    "municipio": "San Alberto",
+    "comunidad": "La Llana",
+    "fecha": "2026-11-22",
+    "lugar": "Cancha",
+    "estado_programacion": "programada",
+    "campo": "Tisquirama A",
+    "proyecto": "Santa Lucia"
+  },
+  {
+    "id": "vmm-06",
+    "municipio": "San Martín",
+    "comunidad": "IER El Cairo - Centro Forestal",
+    "fecha": "2026-11-24",
+    "lugar": "IER El Cairo",
+    "estado_programacion": "programada",
+    "campo": "Midas",
+    "proyecto": "Acordionero"
+  },
+  {
+    "id": "vmm-07",
+    "municipio": "San Martín",
+    "comunidad": "Pueblo Nuevo",
+    "fecha": "2026-11-27",
+    "lugar": "Cancha",
+    "estado_programacion": "programada",
+    "campo": "Tisquirama",
+    "proyecto": "Tisquirama"
+  },
+  {
+    "id": "vmm-08",
+    "municipio": "San Alberto",
+    "comunidad": "Tres Esquinas",
+    "fecha": "2026-11-28",
+    "lugar": "Salón Comunal",
+    "estado_programacion": "programada",
+    "campo": "Tisquirama A",
+    "proyecto": "Santa Lucia"
+  },
+  {
+    "id": "vmm-09",
+    "municipio": "San Alberto",
+    "comunidad": "Los Tendidos",
+    "fecha": null,
+    "lugar": "Salón Comunal",
+    "estado_programacion": "sin_fecha",
+    "campo": "Tisquirama A",
+    "proyecto": "Santa Lucia"
+  },
+  {
+    "id": "vmm-10",
+    "municipio": "Aguachica",
+    "comunidad": "El Juncal",
+    "fecha": "2026-11-29",
+    "lugar": "Cancha",
+    "estado_programacion": "programada",
+    "campo": "VMM2",
+    "proyecto": "Mono Araña"
+  },
+  {
+    "id": "vmm-11",
+    "municipio": "San Martín",
+    "comunidad": "Pitalimón",
+    "fecha": "2026-12-04",
+    "lugar": "Escuela",
+    "estado_programacion": "programada",
+    "campo": "Tisquirama",
+    "proyecto": "Tisquirama"
+  },
+  {
+    "id": "vmm-12",
+    "municipio": "Río de Oro",
+    "comunidad": "Cimarrón",
+    "fecha": "2026-12-05",
+    "lugar": "Salón Comunal",
+    "estado_programacion": "programada",
+    "campo": "Midas",
+    "proyecto": "Chuira-Ayombero"
+  },
+  {
+    "id": "vmm-13",
+    "municipio": "Río de Oro",
+    "comunidad": "Morrison",
+    "fecha": "2026-12-06",
+    "lugar": "Polideportivo",
+    "estado_programacion": "programada",
+    "campo": "Tisquirama B",
+    "proyecto": "Ángeles"
+  },
+  {
+    "id": "vmm-14",
+    "municipio": "San Martín",
+    "comunidad": "Tisquirama",
+    "fecha": "2026-12-11",
+    "lugar": "Polideportivo",
+    "estado_programacion": "programada",
+    "campo": "Tisquirama",
+    "proyecto": "Tisquirama"
+  },
+  {
+    "id": "vmm-15",
+    "municipio": "San Martín",
+    "comunidad": "La Banca Torcoroma",
+    "fecha": "2026-12-12",
+    "lugar": "Polideportivo",
+    "estado_programacion": "programada",
+    "campo": "Midas",
+    "proyecto": "Acordionero"
+  },
+  {
+    "id": "vmm-16",
+    "municipio": "San Martín",
+    "comunidad": "Sector Diviso",
+    "fecha": "2026-12-13",
+    "lugar": "Salón Comunal",
+    "estado_programacion": "programada",
+    "campo": "Midas",
+    "proyecto": "Acordionero"
+  },
+  {
+    "id": "vmm-17",
+    "municipio": "San Martín",
+    "comunidad": "Cuatro Bocas",
+    "fecha": "2026-12-18",
+    "lugar": "Polideportivo",
+    "estado_programacion": "programada",
+    "campo": "Tisquirama",
+    "proyecto": "Tisquirama"
+  },
+  {
+    "id": "vmm-18",
+    "municipio": "San Martín",
+    "comunidad": "Candelia-Campo Alegre",
+    "fecha": "2026-12-19",
+    "lugar": "Cancha",
+    "estado_programacion": "programada",
+    "campo": "Midas",
+    "proyecto": "Zoe"
+  }
+]

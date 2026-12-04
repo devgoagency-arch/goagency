@@ -23,3 +23,6 @@ pnpm-debug.log*
 .unlighthouse
 
 .vercel
+# respuestas locales de desarrollo (GTE)
+.data/
+.env*.local

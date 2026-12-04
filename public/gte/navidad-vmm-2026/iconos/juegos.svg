@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Fondo circular igual al resto de la familia -->
+  <circle cx="256" cy="256" r="226" fill="#E7F4FA"/>
+
+  <!-- Trompo inspirado en la referencia -->
+  <g transform="rotate(-7 260 255)">
+    <!-- perilla -->
+    <path d="M238 104
+             Q258 95 282 102
+             Q307 108 319 122
+             L311 162
+             Q285 169 251 160
+             Z"
+          fill="#004A8F"/>
+
+    <!-- cuerpo superior -->
+    <path d="M172 181
+             Q205 151 258 151
+             Q312 152 348 183
+             Q366 200 374 221
+             Q324 240 258 236
+             Q210 233 166 211
+             Q165 195 172 181Z"
+          fill="#004A8F"/>
+
+    <!-- banda amarilla -->
+    <path d="M157 214
+             Q204 242 260 246
+             Q321 249 380 228
+             L382 263
+             Q326 285 260 281
+             Q202 278 149 251Z"
+          fill="#FFC53A"/>
+
+    <!-- cuerpo azul medio -->
+    <path d="M149 251
+             Q203 282 260 286
+             Q324 290 382 263
+             Q377 310 350 344
+             Q313 374 262 377
+             Q211 376 177 344
+             Q153 312 149 251Z"
+          fill="#0054A6"/>
+
+    <!-- banda verde -->
+    <path d="M176 329
+             Q214 356 260 361
+             Q306 361 346 337
+             Q328 363 300 378
+             Q279 390 259 393
+             Q235 389 214 378
+             Q190 364 176 329Z"
+          fill="#36A942"/>
+
+    <!-- base azul y punta -->
+    <path d="M215 374
+             Q236 389 260 393
+             Q281 391 302 380
+             L292 407
+             Q274 418 249 417
+             Q229 414 216 404Z"
+          fill="#004A8F"/>
+    <path d="M240 411
+             Q260 418 278 412
+             L260 462
+             Q254 474 248 460Z"
+          fill="#004A8F"/>
+  </g>
+
+  <!-- Líneas de movimiento como en la referencia -->
+  <path d="M103 218
+           Q128 190 164 191"
+        fill="none" stroke="#39AA3F" stroke-width="13" stroke-linecap="round"/>
+  <path d="M118 253
+           Q129 276 155 293"
+        fill="none" stroke="#004A8F" stroke-width="13" stroke-linecap="round"/>
+
+  <path d="M357 299
+           Q396 304 421 326"
+        fill="none" stroke="#004A8F" stroke-width="13" stroke-linecap="round"/>
+  <path d="M347 335
+           Q388 353 429 342"
+        fill="none" stroke="#39AA3F" stroke-width="13" stroke-linecap="round"/>
+</svg>
