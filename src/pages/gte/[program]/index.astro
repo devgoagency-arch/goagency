@@ -155,6 +155,9 @@ const burst = Array.from({ length: 14 }, (_, i) => {
 							<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"></path><path id="vmute-icon" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
 						</button>
 						<button type="button" class="vbtn vcc" id="vcc" aria-label="Subtítulos" aria-pressed="true">CC</button>
+						<button type="button" class="vbtn" id="vfull" aria-label="Pantalla completa" aria-pressed="false">
+							<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path id="vfull-icon" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+						</button>
 					</div>
 					<button type="button" class="vposter" data-action="video" aria-label="Ver mensaje de bienvenida: 33 segundos, con sonido">
 						<span class="vplay-big"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"></path></svg></span>
@@ -166,6 +169,9 @@ const burst = Array.from({ length: 14 }, (_, i) => {
 					</audio>
 				</div>
 
+				<div class="hero-icons" aria-hidden="true">
+					{program.activities.filter((a) => a.icon).map((a, i) => <img src={`${A}/iconos/${a.icon}`} alt="" width="150" height="150" style={`animation-delay:${(-i * 0.35).toFixed(2)}s`} />)}
+				</div>
 				<h1>{program.texts.heroTitle}</h1>
 				<p class="lead">{program.texts.intro}</p>
 				<div class="hero-actions">
@@ -669,11 +675,27 @@ const burst = Array.from({ length: 14 }, (_, i) => {
 				$("#vcc").setAttribute("aria-pressed", String(!off));
 			});
 			$("#vplay").addEventListener("click", () => (playing ? pause() : play()));
+			// Pantalla completa: API nativa donde existe (Android, escritorio) y, si no (iPhone), el video ocupa toda la pantalla con CSS.
+			function setFull(on: boolean) {
+				frame.classList.toggle("vfull", on);
+				document.documentElement.classList.toggle("lock", on);
+				$("#vfull").setAttribute("aria-pressed", String(on));
+				$("#vfull").setAttribute("aria-label", on ? "Salir de pantalla completa" : "Pantalla completa");
+				$("#vfull-icon").setAttribute("d", on ? "M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" : "M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5");
+			}
+			$("#vfull").addEventListener("click", () => {
+				const on = !frame.classList.contains("vfull");
+				setFull(on);
+				if (on) frame.requestFullscreen?.().catch(() => {});
+				else if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+			});
+			document.addEventListener("fullscreenchange", () => !document.fullscreenElement && frame.classList.contains("vfull") && setFull(false));
+			document.addEventListener("keydown", (e) => e.key === "Escape" && frame.classList.contains("vfull") && setFull(false));
 			frame.querySelector(".vstage")!.addEventListener("click", () => {
 				if (!frame.classList.contains("poster")) playing ? pause() : play();
 			});
 			// Se pausa solo si la persona baja y deja de verlo.
-			new IntersectionObserver(([e]) => playing && e.intersectionRatio < 0.35 && pause(), { threshold: [0, 0.35] }).observe(frame);
+			new IntersectionObserver(([e]) => playing && !frame.classList.contains("vfull") && e.intersectionRatio < 0.35 && pause(), { threshold: [0, 0.35] }).observe(frame);
 
 			// Botón fijo «Responder encuesta» mientras el botón principal está más abajo en la pantalla.
 			const sticky = $("#sticky-cta");
@@ -713,6 +735,8 @@ const burst = Array.from({ length: 14 }, (_, i) => {
 				--event-pale-blue: #e7f4fa;
 				--radius: 18px;
 				--font: Arial, "Helvetica Neue", Helvetica, sans-serif;
+				/* Tipografía de encabezados del tema GTE; sin licencia web se usa la del sistema (iPhone/Mac la traen) o Arial. */
+				--font-heading: "Avenir Next LT Pro", "Avenir Next", Avenir, Arial, "Helvetica Neue", Helvetica, sans-serif;
 				color-scheme: light;
 			}
 			*,
@@ -922,6 +946,17 @@ const burst = Array.from({ length: 14 }, (_, i) => {
 				margin: 26px 0 14px;
 				font-weight: 700;
 				text-wrap: balance;
+			}
+			.hero-icons {
+				display: flex;
+				justify-content: center;
+				gap: 8px;
+				margin: 18px 0 0;
+			}
+			.hero-icons img {
+				width: clamp(42px, 13vw, 58px);
+				height: auto;
+				animation: bob 2.4s ease-in-out infinite;
 			}
 			.lead {
 				font-size: 17.5px;
@@ -1337,6 +1372,7 @@ const burst = Array.from({ length: 14 }, (_, i) => {
 					0 18px 50px rgba(0, 0, 0, 0.35),
 					0 0 0 2px rgba(253, 187, 48, 0.6);
 				container-type: inline-size;
+				font-family: var(--font-heading);
 				isolation: isolate;
 				text-align: center;
 			}
@@ -1498,7 +1534,7 @@ const burst = Array.from({ length: 14 }, (_, i) => {
 			}
 			.v-huge {
 				margin: 0;
-				font-weight: 800;
+				font-weight: 700;
 				font-size: 14.5cqw;
 				line-height: 1;
 				text-shadow: 0 0.8cqw 0 rgba(0, 0, 0, 0.18);
@@ -1513,7 +1549,7 @@ const burst = Array.from({ length: 14 }, (_, i) => {
 			.v-words span,
 			.v-values li {
 				border-radius: 999px;
-				font-weight: 800;
+				font-weight: 700;
 				box-shadow: 0 1cqw 0 rgba(0, 0, 0, 0.16);
 			}
 			.v-words span {
@@ -1532,7 +1568,7 @@ const burst = Array.from({ length: 14 }, (_, i) => {
 			}
 			.v-big {
 				margin: 0;
-				font-weight: 800;
+				font-weight: 700;
 				font-size: 9cqw;
 				line-height: 1.15;
 				text-wrap: balance;
@@ -1545,18 +1581,7 @@ const burst = Array.from({ length: 14 }, (_, i) => {
 				text-wrap: balance;
 			}
 			.hl {
-				display: inline-block;
-				padding: 0.1em 0.45em 0.16em;
-				color: #fff;
-				background: var(--hl) left center / 0% 100% no-repeat;
-				transition:
-					background-size 0.7s cubic-bezier(0.6, 0, 0.2, 1) 0.2s,
-					color 0.3s ease 0.45s;
-			}
-			.on .hl,
-			.hl.on {
-				background-size: 100% 100%;
-				color: #0b2f5f;
+				color: var(--event-gold);
 			}
 			.v-icons {
 				display: grid;
@@ -1749,6 +1774,25 @@ const burst = Array.from({ length: 14 }, (_, i) => {
 			}
 			.vcc {
 				margin-left: auto;
+			}
+			.vframe.vfull {
+				position: fixed;
+				z-index: 60;
+				inset: 0;
+				margin: auto;
+				width: min(100vw, 100svh * 9 / 16);
+				min-width: 0;
+				max-height: 100svh;
+				border-radius: 0;
+				box-shadow: 0 0 0 100vmax #061630;
+			}
+			.vframe:fullscreen {
+				width: min(100vw, 100vh * 9 / 16);
+				margin: auto;
+				box-shadow: none;
+			}
+			.vframe:fullscreen::backdrop {
+				background: #061630;
 			}
 			.vcc[aria-pressed="false"] {
 				opacity: 0.55;

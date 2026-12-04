@@ -85,14 +85,15 @@ del tablero está en `.env.development.local` (también ignorado).
 Animación 9:16 de 33 s **dentro de la página**, justo debajo del logo de la campaña. El orden de la bienvenida es: logo → video →
 agradecimiento → botón «Responder encuesta» (y un botón fijo abajo mientras ese botón no se ve). El video muestra una portada con
 botón de reproducir: no hay reproducción automática y el audio solo carga al tocarlo. Tiene pausa, silencio, subtítulos (botón CC,
-activos por defecto, y `bienvenida.vtt`) y se pausa solo si la persona baja la pantalla. La encuesta nunca depende de verlo. No
+activos por defecto, y `bienvenida.vtt`) botón de pantalla completa, y se pausa solo si la persona baja la pantalla. Textos en la tipografía de encabezados del tema GTE
+(Avenir Next; donde no está instalada, Arial). La encuesta nunca depende de verlo. No
 simula testimonios ni muestra personas.
 
 **Audio** (`public/gte/navidad-vmm-2026/audio/bienvenida.mp3`, 390 KB):
 - **Locución:** voz generada con IA (Gemini TTS, voz «Gacrux»). Locutora colombiana de unos 45 años, cercana y con energía.
   Lee el texto del brief en 27,8 s.
-- **Música:** instrumental generada con IA (Google Lyria 3.5), vallenato navideño de ritmo alegre.
-  Se eligió por la región del Valle del Magdalena Medio. La música baja bajo la voz y su remate final suena justo después de la
+- **Música:** instrumental original generada con IA (Google Lyria 3.5): aguinaldo navideño animado con tiple y guitarra
+  rasgueados, maracas, güiro y cascabeles. La música baja bajo la voz y su remate final suena justo después de la
   última frase.
 - **Pistas separadas** para editar: `docs/gte/audio/` (mezcla, solo voz, solo música).
 - **Pendiente:** confirmar con GTE que acepta voz y música generadas por IA. La alternativa es una locutora real y música licenciada.
@@ -100,8 +101,8 @@ simula testimonios ni muestra personas.
 
 | Tiempo | Visual | Locución |
 |---|---|---|
-| 0–7,4 s | Estrella dorada que gira, «Esta Navidad», píldoras compartir · celebrar · reconocer, trazo dorado en «como comunidad» | Esta Navidad nos encontramos… |
-| 7,4–13,4 s | «¡Gracias por recibirnos!» sobre trazo dorado; los 6 íconos de actividades entran uno a uno y rebotan | Gracias por recibirnos, por compartir sus talentos… |
+| 0–7,4 s | Estrella dorada que gira, «Esta Navidad», píldoras compartir · celebrar · reconocer, «como comunidad» en dorado | Esta Navidad nos encontramos… |
+| 7,4–13,4 s | «¡Gracias por recibirnos!» en dorado; los 6 íconos de actividades entran uno a uno y rebotan | Gracias por recibirnos, por compartir sus talentos… |
 | 13,4–19 s | Los cinco valores del brief en píldoras de colores, uno a uno | Cada encuentro nos recuerda… |
 | 19–24,1 s | Logo Gran Tierra Energy grande y lockup de la campaña | En nombre de Gran Tierra Energy… |
 | 24,1–33,2 s | «Ahora queremos conocer tu experiencia», estallido de estrellas con el remate musical, flecha «Responde aquí abajo» y logo GTE | Ahora queremos conocer tu experiencia… |
