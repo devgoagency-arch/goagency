@@ -79,7 +79,7 @@ const values = ["Solidaridad", "Respeto", "Amistad", "Amor por el territorio", "
 					<button class="btn btn-gold" type="button" data-action="start">Responder encuesta</button>
 					<button class="btn btn-ghost" type="button" data-action="video">
 						<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"></path></svg>
-						<span>Ver mensaje de bienvenida <span class="muted">· opcional, 36 s</span></span>
+						<span>Ver mensaje de bienvenida <span class="muted">· opcional, 35 s</span></span>
 					</button>
 				</div>
 			</div>
@@ -162,15 +162,23 @@ const values = ["Solidaridad", "Respeto", "Amistad", "Amor por el territorio", "
 						<p class="v-big small">Queremos conocer tu experiencia</p>
 					</div>
 				</div>
+				<p class="vcap" id="vcap" aria-hidden="true"></p>
 				<div class="vbar"><span id="vprogress"></span></div>
 				<div class="vcontrols">
 					<button type="button" class="vbtn" id="vplay" aria-label="Pausar">
 						<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path id="vplay-icon" d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"></path></svg>
 					</button>
+					<button type="button" class="vbtn" id="vmute" aria-label="Silenciar" aria-pressed="false">
+						<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"></path><path id="vmute-icon" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+					</button>
 					<button type="button" class="vbtn vskip" data-action="close-video">Omitir</button>
 				</div>
 			</div>
 			<button type="button" class="btn btn-gold vcta" data-action="start-from-video">Responder encuesta</button>
+			<!-- Locución (voz IA, Gemini TTS) + música instrumental (Lyria). Solo carga si la persona abre el video. -->
+			<audio id="vaudio" preload="none" src={`${A}/audio/bienvenida.mp3`}>
+				<track kind="captions" srclang="es" label="Español" src={`${A}/audio/bienvenida.vtt`} default />
+			</audio>
 		</div>
 
 		<script type="application/json" id="gte-config" set:html={JSON.stringify(clientConfig)} />
@@ -502,47 +510,94 @@ const values = ["Solidaridad", "Respeto", "Amistad", "Amor por el territorio", "
 				}
 			}
 
-			/* ---------- Video de bienvenida (opcional, sin audio, omitible) ---------- */
-			const SCENES = [0, 4, 10, 17, 24, 30];
-			const TOTAL = 36;
+			/* ---------- Video de bienvenida (opcional, omitible; el audio solo suena tras el clic) ---------- */
+			// Tiempos sincronizados con la locución (bienvenida.mp3, 35 s; la voz entra en el segundo 1).
+			const SCENES = [0, 8.1, 10.1, 15.0, 21.3, 26.6];
+			const TOTAL = 35;
+			const CUES: [number, number, string][] = [
+				[1.0, 7.6, "Esta Navidad nos encontramos para compartir, celebrar y reconocer todo aquello que nos une como comunidad."],
+				[8.3, 9.9, "Gracias por recibirnos,"],
+				[10.25, 14.6, "por compartir sus talentos, sus historias y la alegría de estar juntos."],
+				[15.15, 20.8, "Cada encuentro nos recuerda el valor de escucharnos, de compartir y de seguir construyendo juntos."],
+				[21.45, 26.3, "En nombre de Gran Tierra Energy, gracias por ser parte de Gran Tierra en Mi Comunidad."],
+				[26.75, 29.0, "Ahora queremos conocer tu experiencia."],
+				[29.4, 31.7, "¡Tu opinión es muy importante para nosotros!"],
+			];
 			const modal = $("#video");
+			const audio = $<HTMLAudioElement>("#vaudio");
 			let t0 = 0,
 				elapsed = 0,
 				playing = false,
+				audioMode = false, // true: el reloj lo marca el audio; false: temporizador (audio cargando, bloqueado o silenciado por error)
 				raf = 0,
+				lastCue = "",
 				lastFocus: HTMLElement | null = null;
+
+			const now = () => (audioMode ? audio.currentTime : elapsed + (playing ? (performance.now() - t0) / 1000 : 0));
 
 			function setScene(t: number) {
 				const idx = SCENES.reduce((acc, s, i) => (t >= s ? i : acc), 0);
 				modal.querySelectorAll<HTMLElement>(".scene").forEach((el) => el.classList.toggle("on", Number(el.dataset.scene) === idx));
 				if (idx === 3) {
-					const k = Math.floor((t - 17) / 1.3);
+					const k = Math.floor((t - SCENES[3]) / 1.1);
 					modal.querySelectorAll(".v-values li").forEach((li, i) => li.classList.toggle("on", i <= k));
+				}
+				const cue = CUES.find(([a, b]) => t >= a && t < b)?.[2] ?? "";
+				if (cue !== lastCue) {
+					$("#vcap").textContent = cue;
+					$("#vcap").classList.toggle("on", !!cue);
+					lastCue = cue;
 				}
 				$("#vprogress").style.width = `${Math.min(t / TOTAL, 1) * 100}%`;
 			}
-			function tick(now: number) {
+			function tick() {
 				if (!playing) return;
-				const t = elapsed + (now - t0) / 1000;
+				const t = now();
 				setScene(t);
 				if (t >= TOTAL) {
+					pause();
 					elapsed = TOTAL;
-					return pause();
+					return;
 				}
 				raf = requestAnimationFrame(tick);
 			}
+			// Si el audio tarda en cargar (datos móviles), la animación sigue con el temporizador
+			// y el audio se alinea al punto actual cuando empieza a sonar.
+			audio.addEventListener("playing", () => {
+				if (!playing) return audio.pause();
+				if (!audioMode) {
+					const t = now();
+					if (Math.abs(audio.currentTime - t) > 0.3) audio.currentTime = t;
+					audioMode = true;
+				}
+			});
+			audio.addEventListener("waiting", () => {
+				if (!audioMode) return;
+				elapsed = audio.currentTime;
+				t0 = performance.now();
+				audioMode = false;
+			});
+			audio.addEventListener("ended", () => playing && ((elapsed = TOTAL), pause()));
+
 			function play() {
-				if (elapsed >= TOTAL) elapsed = 0;
+				if (now() >= TOTAL) elapsed = 0;
 				playing = true;
+				audioMode = false;
 				t0 = performance.now();
 				modal.classList.remove("paused");
 				$("#vplay-icon").setAttribute("d", "M7 5h4v14H7zM13 5h4v14h-4z");
 				$("#vplay").setAttribute("aria-label", "Pausar");
+				try {
+					if (Math.abs(audio.currentTime - elapsed) > 0.3) audio.currentTime = elapsed;
+				} catch {}
+				audio.play().catch(() => {}); // si el navegador lo bloquea, sigue en silencio con subtítulos
 				raf = requestAnimationFrame(tick);
 			}
 			function pause() {
-				if (playing) elapsed += (performance.now() - t0) / 1000;
+				elapsed = Math.min(now(), TOTAL);
 				playing = false;
+				audioMode = false;
+				audio.pause();
 				cancelAnimationFrame(raf);
 				modal.classList.add("paused");
 				$("#vplay-icon").setAttribute("d", "M8 5v14l11-7z");
@@ -564,6 +619,12 @@ const values = ["Solidaridad", "Respeto", "Amistad", "Amor por el territorio", "
 				document.documentElement.classList.remove("lock");
 				lastFocus?.focus();
 			}
+			$("#vmute").addEventListener("click", () => {
+				audio.muted = !audio.muted;
+				$("#vmute").setAttribute("aria-pressed", String(audio.muted));
+				$("#vmute").setAttribute("aria-label", audio.muted ? "Activar sonido" : "Silenciar");
+				$("#vmute-icon").setAttribute("d", audio.muted ? "M16 9l5 6M21 9l-5 6" : "M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12");
+			});
 			$("#vplay").addEventListener("click", () => (playing ? pause() : play()));
 			modal.addEventListener("keydown", (e) => {
 				if (e.key === "Escape") closeVideo();
@@ -1365,6 +1426,25 @@ const values = ["Solidaridad", "Respeto", "Amistad", "Amor por el territorio", "
 			.paused .v-icons img {
 				animation-play-state: paused;
 			}
+			.vcap {
+				position: absolute;
+				left: 12px;
+				right: 12px;
+				bottom: 80px;
+				margin: 0;
+				padding: 8px 12px;
+				border-radius: 10px;
+				background: rgba(4, 20, 46, 0.72);
+				color: #fff;
+				font-size: clamp(13px, 3.6vw, 15px);
+				line-height: 1.35;
+				text-align: center;
+				opacity: 0;
+				transition: opacity 0.25s ease;
+			}
+			.vcap.on {
+				opacity: 1;
+			}
 			.vbar {
 				position: absolute;
 				left: 14px;
@@ -1387,7 +1467,8 @@ const values = ["Solidaridad", "Respeto", "Amistad", "Amor por el territorio", "
 				right: 0;
 				bottom: 10px;
 				display: flex;
-				justify-content: space-between;
+				gap: 8px;
+				justify-content: flex-start;
 				padding: 0 10px;
 			}
 			.vbtn {
@@ -1403,6 +1484,9 @@ const values = ["Solidaridad", "Respeto", "Amistad", "Amor por el territorio", "
 				cursor: pointer;
 				padding: 0 16px;
 				font-weight: 700;
+			}
+			.vskip {
+				margin-left: auto;
 			}
 			.vbtn:hover {
 				background: rgba(255, 255, 255, 0.24);

@@ -80,24 +80,31 @@ del tablero está en `.env.development.local` (también ignorado).
 | Conocimiento de canales | Sí ÷ respuestas a q08 × 100 (autodeclarado) |
 | Tasa de respuesta | No se calcula: no hay denominador verificado de asistentes por jornada |
 
-## Video de bienvenida: storyboard (versión tipográfica provisional)
+## Video de bienvenida: storyboard y audio
 
-Es una secuencia animada en la propia página, en formato 9:16 y de 36 s. No tiene audio, se puede omitir, nunca arranca sola y
-la encuesta nunca depende de verla. No simula testimonios ni usa imágenes de personas.
+Es una secuencia animada en la propia página, en formato 9:16 y de 35 s. Tiene locución y música; el audio solo carga y suena
+cuando la persona abre el video (no hay reproducción automática), lleva botón para silenciar, subtítulos en pantalla siempre
+visibles (y `bienvenida.vtt`), y se puede omitir. La encuesta nunca depende de verlo. No simula testimonios ni muestra personas.
 
-| Tiempo | Visual actual (sin fotos) | Texto | Con fotos autorizadas |
+**Audio** (`public/gte/navidad-vmm-2026/audio/bienvenida.mp3`, 411 KB):
+- **Locución:** voz generada con IA (Gemini TTS, voz «Gacrux»). Locutora colombiana de unos 45 años con tono neutro,
+  corporativo y cercano. Lee el texto del brief en 30,6 s.
+- **Música:** instrumental generada con IA (Google Lyria 3.5). Navidad colombiana acústica con guitarra, tiple, piano y
+  campanitas. La música baja de volumen automáticamente bajo la voz y se desvanece al final.
+- **Pistas separadas** para editar: `docs/gte/audio/` (mezcla, solo voz, solo música).
+- **Pendiente:** confirmar con GTE que acepta voz y música generadas por IA. La alternativa es una locutora real y música licenciada.
+
+| Tiempo | Visual actual (sin fotos) | Texto en pantalla | Locución |
 |---|---|---|---|
-| 0–4 s | Fondo azul, lockup de campaña, estrellas de ocho puntas | La magia de lo que construimos juntos | Igual |
-| 4–10 s | Estrella y texto | Gracias por recibirnos | Llegada de familias |
-| 10–17 s | Íconos de las 6 actividades | Gracias por compartir sus talentos y su alegría | Juegos y experiencias |
-| 17–24 s | Los cinco valores aparecen uno a uno | Solidaridad · Respeto · Amistad · Amor por el territorio · Esperanza | Obra, manualidades |
-| 24–30 s | Estrellas y texto | Sigamos construyendo juntos | Momentos comunitarios |
-| 30–36 s | Logo Gran Tierra Energy | Queremos conocer tu experiencia | Igual |
+| 0–8 s | Fondo azul, lockup de campaña, estrellas de ocho puntas | La magia de lo que construimos juntos | Esta Navidad nos encontramos… |
+| 8–10 s | Estrella y texto | Gracias por recibirnos | Gracias por recibirnos, |
+| 10–15 s | Íconos de las 6 actividades | Gracias por compartir sus talentos y su alegría | por compartir sus talentos… |
+| 15–21 s | Los cinco valores, uno a uno | Solidaridad · Respeto · Amistad · Amor por el territorio · Esperanza | Cada encuentro nos recuerda… |
+| 21–26,5 s | Estrellas y texto | Sigamos construyendo juntos | En nombre de Gran Tierra Energy… |
+| 26,5–35 s | Logo Gran Tierra Energy | Queremos conocer tu experiencia | Ahora queremos conocer tu experiencia… |
 
-El botón «Responder encuesta» es un elemento web fuera del video. Para la versión final se necesita: fotos o clips con
-autorización (sin menores sin permiso comprobado), la locución del brief grabada, música original o licenciada, y la exportación
-en MP4 H.264 (+ WebM opcional), con póster y subtítulos VTT. Con eso se reemplaza la secuencia por un `<video>`
-(sin autoplay con audio).
+El botón «Responder encuesta» es un elemento web fuera del video. Con fotos o clips autorizados, se cambian los fondos de las
+escenas 2 a 5 o se reemplaza todo por un `<video>` MP4 H.264 + VTT reutilizando este audio.
 
 ## Checklist de lanzamiento
 
