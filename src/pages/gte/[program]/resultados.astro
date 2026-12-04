@@ -585,7 +585,7 @@ const mode = storeMode();
 			.f {
 				display: grid;
 				gap: 5px;
-				min-width: 160px;
+				min-width: min(160px, 100%);
 				flex: 1;
 			}
 			.f label {
@@ -603,6 +603,9 @@ const mode = storeMode();
 				background: #fff;
 				min-height: 44px;
 				color: var(--ink);
+				width: 100%;
+				min-width: 0;
+				text-overflow: ellipsis;
 			}
 			.f select:disabled {
 				background: #f3f6fa;
@@ -710,6 +713,9 @@ const mode = storeMode();
 				gap: 14px;
 				margin-top: 14px;
 			}
+			.grid > * {
+				min-width: 0;
+			}
 			.chart {
 				padding: 18px 20px 20px;
 			}
@@ -762,6 +768,8 @@ const mode = storeMode();
 				gap: 8px;
 				font-size: 14px;
 				color: var(--ink);
+				min-width: 0;
+				overflow-wrap: anywhere;
 			}
 			.bar-track {
 				height: 14px;
@@ -978,10 +986,10 @@ const mode = storeMode();
 			}
 			@media (max-width: 520px) {
 				.grid {
-					grid-template-columns: 1fr;
+					grid-template-columns: minmax(0, 1fr);
 				}
 				.bar-row {
-					grid-template-columns: 1fr auto;
+					grid-template-columns: minmax(0, 1fr) auto;
 				}
 				.bar-track {
 					grid-column: 1 / -1;
