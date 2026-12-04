@@ -162,7 +162,7 @@ const mode = storeMode();
 
 		<footer class="foot">
 			Piloto desarrollado por GO Agency · Propuesta sujeta a aprobación de Gran Tierra Energy{
-				!demo && authed && mode !== "supabase" && <span class="warn"> · Almacenamiento: {mode === "local" ? "archivo local de desarrollo" : "sin configurar"}</span>
+				!demo && authed && mode !== "supabase" && mode !== "sheets" && <span class="warn"> · Almacenamiento: {mode === "local" ? "archivo local de desarrollo" : "sin configurar"}</span>
 			}
 		</footer>
 

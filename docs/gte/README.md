@@ -36,6 +36,16 @@ public/gte/navidad-vmm-2026/              logos, íconos y decoraciones de campa
 catálogo de localidades, sus actividades y textos aprobados. Queda disponible en `/gte/<slug>` y `/gte/<slug>/resultados` sin
 tocar las páginas. Cada respuesta se guarda con `program_id`, así que los resultados nunca se mezclan.
 
+## Demo con Google Sheets (sin Supabase)
+
+Para la demostración las respuestas se guardan en la hoja **«GTE · Respuestas encuesta (demo)»** (Drive de GO), pestaña
+`respuestas`, una fila por encuesta. El servidor le escribe a través de un Apps Script publicado como aplicación web
+(`docs/gte/google-sheets/Code.gs`, con las instrucciones de instalación al inicio). El tablero lee la misma hoja.
+
+Variables en Vercel: `GTE_SHEETS_URL` (URL `/exec` del Apps Script) y `GTE_SHEETS_SECRET` (la misma clave guardada en las
+propiedades del script), más `GTE_ADMIN_PASSWORD` y `GTE_SESSION_SECRET` para el tablero. Si están las de Supabase, Supabase
+tiene prioridad. Para un piloto real con más volumen, pasar a Supabase (abajo).
+
 ## Puesta en marcha (producción en Vercel)
 
 1. **Supabase:** crear un proyecto (o usar la integración de Supabase del Marketplace de Vercel, que crea las variables sola).
